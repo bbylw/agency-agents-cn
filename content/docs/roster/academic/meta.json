@@ -1,0 +1,14 @@
+{
+  "title": "学术研究",
+  "icon": "GraduationCap",
+  "pages": [
+    "index",
+    "anthropologist",
+    "geographer",
+    "historian",
+    "narratologist",
+    "psychologist",
+    "statistician"
+  ],
+  "defaultOpen": false
+}

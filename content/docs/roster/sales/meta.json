@@ -1,0 +1,17 @@
+{
+  "title": "销售",
+  "icon": "TrendingUp",
+  "pages": [
+    "index",
+    "account-strategist",
+    "deal-strategist",
+    "discovery-coach",
+    "offer-lead-gen-strategist",
+    "outbound-strategist",
+    "pipeline-analyst",
+    "proposal-strategist",
+    "coach",
+    "engineer"
+  ],
+  "defaultOpen": false
+}

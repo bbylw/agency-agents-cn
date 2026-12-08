@@ -1,0 +1,20 @@
+{
+  "title": "安全",
+  "icon": "ShieldCheck",
+  "pages": [
+    "index",
+    "ai-generated-code-auditor",
+    "appsec-engineer",
+    "blockchain-security-auditor",
+    "cloud-security-architect",
+    "compliance-auditor",
+    "incident-responder",
+    "penetration-tester",
+    "secrets-credential-engineer",
+    "architect",
+    "senior-secops",
+    "threat-detection-engineer",
+    "threat-intelligence-analyst"
+  ],
+  "defaultOpen": false
+}

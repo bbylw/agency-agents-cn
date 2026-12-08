@@ -1,0 +1,17 @@
+{
+  "title": "测试",
+  "icon": "FlaskConical",
+  "pages": [
+    "index",
+    "accessibility-auditor",
+    "api-tester",
+    "evidence-collector",
+    "performance-benchmarker",
+    "reality-checker",
+    "test-automation-engineer",
+    "test-results-analyzer",
+    "tool-evaluator",
+    "workflow-optimizer"
+  ],
+  "defaultOpen": false
+}

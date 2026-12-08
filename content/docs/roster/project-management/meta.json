@@ -1,0 +1,15 @@
+{
+  "title": "项目管理",
+  "icon": "ClipboardList",
+  "pages": [
+    "index",
+    "experiment-tracker",
+    "jira-workflow-steward",
+    "meeting-notes-specialist",
+    "project-shepherd",
+    "project-manager-senior",
+    "studio-operations",
+    "studio-producer"
+  ],
+  "defaultOpen": false
+}

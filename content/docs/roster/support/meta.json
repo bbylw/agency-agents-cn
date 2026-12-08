@@ -1,0 +1,14 @@
+{
+  "title": "支持",
+  "icon": "LifeBuoy",
+  "pages": [
+    "index",
+    "analytics-reporter",
+    "executive-summary-generator",
+    "finance-tracker",
+    "infrastructure-maintainer",
+    "legal-compliance-checker",
+    "support-responder"
+  ],
+  "defaultOpen": false
+}

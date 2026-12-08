@@ -1,0 +1,11 @@
+{
+  "title": "医疗健康",
+  "icon": "Stethoscope",
+  "pages": [
+    "index",
+    "clinical-evidence-agent",
+    "innovation-strategist",
+    "sovereign-health-systems-agent"
+  ],
+  "defaultOpen": false
+}

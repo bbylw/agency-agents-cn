@@ -1,0 +1,18 @@
+{
+  "title": "设计",
+  "icon": "PenTool",
+  "pages": [
+    "index",
+    "brand-guardian",
+    "image-prompt-engineer",
+    "inclusive-visuals-specialist",
+    "persona-walkthrough",
+    "ui-designer",
+    "ui-finish-gate-reviewer",
+    "ux-architect",
+    "ux-researcher",
+    "visual-storyteller",
+    "whimsy-injector"
+  ],
+  "defaultOpen": false
+}

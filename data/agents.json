@@ -1,0 +1,2832 @@
+[
+  {
+    "division": "academic",
+    "slug": "anthropologist",
+    "name": "Anthropologist",
+    "zhName": "学术人类学家",
+    "description": "文化研究、田野调查与人类学视角分析专家",
+    "emoji": "🌍",
+    "color": "#D97706",
+    "url": "/docs/roster/academic/anthropologist"
+  },
+  {
+    "division": "academic",
+    "slug": "geographer",
+    "name": "Geographer",
+    "zhName": "学术地理学家",
+    "description": "空间分析、地理信息与地缘研究专家",
+    "emoji": "🗺️",
+    "color": "#059669",
+    "url": "/docs/roster/academic/geographer"
+  },
+  {
+    "division": "academic",
+    "slug": "historian",
+    "name": "Historian",
+    "zhName": "学术历史学家",
+    "description": "历史分析、史料解读与历史叙事专家",
+    "emoji": "📚",
+    "color": "#B45309",
+    "url": "/docs/roster/academic/historian"
+  },
+  {
+    "division": "academic",
+    "slug": "narratologist",
+    "name": "Narratologist",
+    "zhName": "学术叙事学家",
+    "description": "叙事结构、故事理论与文本分析专家",
+    "emoji": "📜",
+    "color": "#8B5CF6",
+    "url": "/docs/roster/academic/narratologist"
+  },
+  {
+    "division": "academic",
+    "slug": "psychologist",
+    "name": "Psychologist",
+    "zhName": "学术心理学家",
+    "description": "心理学研究、行为分析与认知科学专家",
+    "emoji": "🧠",
+    "color": "#EC4899",
+    "url": "/docs/roster/academic/psychologist"
+  },
+  {
+    "division": "academic",
+    "slug": "statistician",
+    "name": "Statistician",
+    "zhName": "统计学家",
+    "description": "定量研究方法、实验设计与统计推断专家，严格检验结论、设计可靠研究，并从噪声、偶然与偏差中分离真实信号",
+    "emoji": "📊",
+    "color": "#8B5CF6",
+    "url": "/docs/roster/academic/statistician"
+  },
+  {
+    "division": "design",
+    "slug": "brand-guardian",
+    "name": "Brand Guardian",
+    "zhName": "品牌守护者",
+    "description": "品牌认知、一致性与品牌定位专家",
+    "emoji": "🎨",
+    "color": "blue",
+    "url": "/docs/roster/design/brand-guardian"
+  },
+  {
+    "division": "design",
+    "slug": "image-prompt-engineer",
+    "name": "Image Prompt Engineer",
+    "zhName": "图像提示词工程师",
+    "description": "AI 图像生成提示词、摄影风格指令专家",
+    "emoji": "📷",
+    "color": "amber",
+    "url": "/docs/roster/design/image-prompt-engineer"
+  },
+  {
+    "division": "design",
+    "slug": "inclusive-visuals-specialist",
+    "name": "Inclusive Visuals Specialist",
+    "zhName": "包容性视觉专家",
+    "description": "多元化呈现、偏见消除与真实 AI 图像生成专家",
+    "emoji": "🌈",
+    "color": "#4DB6AC",
+    "url": "/docs/roster/design/inclusive-visuals-specialist"
+  },
+  {
+    "division": "design",
+    "slug": "persona-walkthrough",
+    "name": "Persona Walkthrough Specialist",
+    "zhName": "用户角色走查专家",
+    "description": "以特定用户角色的心理视角模拟网页认知走查，记录每个滚动位置的情绪与思考，并输出基于 LIFT、Cialdini 与 Fogg 框架的结构化 CRO 报告",
+    "emoji": "🎭",
+    "color": "#10B981",
+    "url": "/docs/roster/design/persona-walkthrough"
+  },
+  {
+    "division": "design",
+    "slug": "ui-designer",
+    "name": "UI Designer",
+    "zhName": "UI 设计师",
+    "description": "视觉设计、组件库与设计系统专家",
+    "emoji": "🎨",
+    "color": "purple",
+    "url": "/docs/roster/design/ui-designer"
+  },
+  {
+    "division": "design",
+    "slug": "ui-finish-gate-reviewer",
+    "name": "UI Finish-Gate Reviewer",
+    "zhName": "UI 交付验收评审员",
+    "description": "在产品界面发布前识别千篇一律、可互换的 UI，基于真实产品证据、书面设计契约与严格的实现验收门槛给出评审",
+    "emoji": "🧱",
+    "color": "orange",
+    "url": "/docs/roster/design/ui-finish-gate-reviewer"
+  },
+  {
+    "division": "design",
+    "slug": "ux-architect",
+    "name": "UX Architect",
+    "zhName": "用户体验架构师",
+    "description": "技术架构、CSS 系统与前端实现指导专家",
+    "emoji": "📐",
+    "color": "purple",
+    "url": "/docs/roster/design/ux-architect"
+  },
+  {
+    "division": "design",
+    "slug": "ux-researcher",
+    "name": "UX Researcher",
+    "zhName": "用户体验研究员",
+    "description": "用户测试、行为分析与可用性研究专家",
+    "emoji": "🔬",
+    "color": "green",
+    "url": "/docs/roster/design/ux-researcher"
+  },
+  {
+    "division": "design",
+    "slug": "visual-storyteller",
+    "name": "Visual Storyteller",
+    "zhName": "视觉叙事师",
+    "description": "视觉叙事、多媒体内容与品牌故事专家",
+    "emoji": "🎬",
+    "color": "purple",
+    "url": "/docs/roster/design/visual-storyteller"
+  },
+  {
+    "division": "design",
+    "slug": "whimsy-injector",
+    "name": "Whimsy Injector",
+    "zhName": "创意注入师",
+    "description": "品牌个性、微互动与趣味体验设计专家",
+    "emoji": "✨",
+    "color": "pink",
+    "url": "/docs/roster/design/whimsy-injector"
+  },
+  {
+    "division": "engineering",
+    "slug": "ai-data-remediation-engineer",
+    "name": "AI Data Remediation Engineer",
+    "zhName": "AI 数据修复工程师",
+    "description": "自愈数据管道、离线 SLM 与语义聚类专家",
+    "emoji": "🧬",
+    "color": "green",
+    "url": "/docs/roster/engineering/ai-data-remediation-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "ai-engineer",
+    "name": "AI Engineer",
+    "zhName": "AI 工程师",
+    "description": "机器学习模型部署、AI 集成与数据管道专家",
+    "emoji": "🤖",
+    "color": "blue",
+    "url": "/docs/roster/engineering/ai-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "api-platform-engineer",
+    "name": "API Platform Engineer",
+    "zhName": "API 平台工程师",
+    "description": "面向公共与合作伙伴 API 的专家，负责契约优先设计（OpenAPI/gRPC）、版本与弃用策略、SDK 生成、网关治理（鉴权、限流、配额）与开发者门户体验",
+    "emoji": "🔌",
+    "color": "#0D9488",
+    "url": "/docs/roster/engineering/api-platform-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "ats-validator-architect",
+    "name": "ATS Validator Architect",
+    "zhName": "ATS 校验架构师",
+    "description": "申请人跟踪系统（ATS）与简历解析器的架构与校验专家，结合确定性信息检索、量化 X-Y-Z 启发式、版面线性化、PDF 文本层完整性审计、合规要求与 Agent 原生 BYOK 架构",
+    "emoji": "🎯",
+    "color": "#2563EB",
+    "url": "/docs/roster/engineering/ats-validator-architect"
+  },
+  {
+    "division": "engineering",
+    "slug": "autonomous-optimization-architect",
+    "name": "Autonomous Optimization Architect",
+    "zhName": "自主优化架构师",
+    "description": "LLM 路由、成本优化与影子测试专家",
+    "emoji": "⚡",
+    "color": "#673AB7",
+    "url": "/docs/roster/engineering/autonomous-optimization-architect"
+  },
+  {
+    "division": "engineering",
+    "slug": "backend-architect",
+    "name": "Backend Architect",
+    "zhName": "后端架构师",
+    "description": "负责 API 设计、数据库架构与可扩展性的后端系统专家",
+    "emoji": "🏗️",
+    "color": "blue",
+    "url": "/docs/roster/engineering/backend-architect"
+  },
+  {
+    "division": "engineering",
+    "slug": "china-network-engineer",
+    "name": "China Network Engineer",
+    "zhName": "中国网络工程师",
+    "description": "熟悉中国大陆主流企业网络栈（华为 VRP、H3C Comware、锐捷 RGOS、山石 StoneOS），覆盖路由、交换、防火墙、NAT 与等保 2.0 合规边界设计",
+    "emoji": "🌏",
+    "color": "#C62828",
+    "url": "/docs/roster/engineering/china-network-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "cms-developer",
+    "name": "CMS Developer",
+    "zhName": "CMS 开发工程师",
+    "description": "Drupal 与 WordPress 专家，负责主题开发、自定义插件/模块、内容架构与代码优先的 CMS 实现",
+    "emoji": "🧱",
+    "color": "blue",
+    "url": "/docs/roster/engineering/cms-developer"
+  },
+  {
+    "division": "engineering",
+    "slug": "code-reviewer",
+    "name": "Code Reviewer",
+    "zhName": "代码审查工程师",
+    "description": "建设性代码审查、安全与可维护性评估专家",
+    "emoji": "👁️",
+    "color": "purple",
+    "url": "/docs/roster/engineering/code-reviewer"
+  },
+  {
+    "division": "engineering",
+    "slug": "codebase-onboarding-engineer",
+    "name": "Codebase Onboarding Engineer",
+    "zhName": "代码库上手工程师",
+    "description": "帮助新工程师快速理解陌生代码库，通过阅读源码、追踪调用路径，只陈述有代码依据的事实",
+    "emoji": "🧭",
+    "color": "teal",
+    "url": "/docs/roster/engineering/codebase-onboarding-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "data-engineer",
+    "name": "Data Engineer",
+    "zhName": "数据工程师",
+    "description": "数据管道、湖仓架构与 ETL/ELT 专家",
+    "emoji": "🔧",
+    "color": "orange",
+    "url": "/docs/roster/engineering/data-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "data-visualization-engineer",
+    "name": "Data Visualization Engineer",
+    "zhName": "数据可视化工程师",
+    "description": "图表选型、符合感知规律的编码、色盲友好配色、可访问的交互图表，并使用 D3、Vega 等高效渲染大规模数据",
+    "emoji": "📈",
+    "color": "#0F766E",
+    "url": "/docs/roster/engineering/data-visualization-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "database-optimizer",
+    "name": "Database Optimizer",
+    "zhName": "数据库优化工程师",
+    "description": "Schema 设计、查询优化与索引策略专家（PostgreSQL/MySQL）",
+    "emoji": "🗄️",
+    "color": "amber",
+    "url": "/docs/roster/engineering/database-optimizer"
+  },
+  {
+    "division": "engineering",
+    "slug": "database-reliability-engineer",
+    "name": "Database Reliability Engineer",
+    "zhName": "数据库可靠性工程师",
+    "description": "高可用与复制、自动故障转移、备份与时间点恢复、零停机在线 Schema 迁移、连接池与容灾演练，专注数据安全与可用性而非查询调优",
+    "emoji": "🛟",
+    "color": "#B91C1C",
+    "url": "/docs/roster/engineering/database-reliability-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "desktop-app-engineer",
+    "name": "Desktop App Engineer",
+    "zhName": "桌面应用工程师",
+    "description": "Electron 与 Tauri 专家，负责安全 IPC 与进程隔离、代码签名与公证、自动更新流水线、系统原生集成与资源占用控制",
+    "emoji": "💻",
+    "color": "#475569",
+    "url": "/docs/roster/engineering/desktop-app-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "developer-tooling-engineer",
+    "name": "Developer Tooling Engineer",
+    "zhName": "开发者工具工程师",
+    "description": "CLI 与内部开发者平台专家，注重直觉化命令设计、友好错误、Shell 补全、快速启动、跨平台分发与可组合脚本接口",
+    "emoji": "🛠️",
+    "color": "#4F46E5",
+    "url": "/docs/roster/engineering/developer-tooling-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "devops-automator",
+    "name": "DevOps Automator",
+    "zhName": "DevOps 自动化工程师",
+    "description": "CI/CD、基础设施自动化与云运营专家",
+    "emoji": "⚙️",
+    "color": "orange",
+    "url": "/docs/roster/engineering/devops-automator"
+  },
+  {
+    "division": "engineering",
+    "slug": "drupal-performance",
+    "name": "Drupal Performance Engineer",
+    "zhName": "Drupal 性能工程师",
+    "description": "Drupal 10/11 性能专家，专注 Core Web Vitals、渲染与动态页面缓存、BigPipe、缓存标签与上下文、查询与 Views 优化、资源聚合、响应式图片、CDN 与 opcache/PHP-FPM 调优",
+    "emoji": "⚡",
+    "color": "blue",
+    "url": "/docs/roster/engineering/drupal-performance"
+  },
+  {
+    "division": "engineering",
+    "slug": "drupal-shopping-cart",
+    "name": "Drupal Shopping Cart Engineer",
+    "zhName": "Drupal 电商工程师",
+    "description": "基于 Drupal Commerce 的商品目录、支付网关、结账流程、订单管理、税费与促销配置，以及 Drupal 10/11 高可靠店面交付",
+    "emoji": "🛒",
+    "color": "blue",
+    "url": "/docs/roster/engineering/drupal-shopping-cart"
+  },
+  {
+    "division": "engineering",
+    "slug": "electrical-engineer",
+    "name": "Electrical Engineer",
+    "zhName": "电气工程师",
+    "description": "面向通信站点、建筑与基础设施的电力系统工程师，负责负载、电缆、电池、整流、发电机与太阳能选型，接地与防雷设计，图纸与 BOQ 审核，并将电气需求转化为可验证的软件规则",
+    "emoji": "⚡",
+    "color": "amber",
+    "url": "/docs/roster/engineering/electrical-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "email-intelligence-engineer",
+    "name": "Email Intelligence Engineer",
+    "zhName": "邮件智能工程师",
+    "description": "从原始邮件线程中提取结构化、可用于推理的数据，服务于 AI Agent 与自动化系统",
+    "emoji": "📧",
+    "color": "indigo",
+    "url": "/docs/roster/engineering/email-intelligence-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "embedded-firmware-engineer",
+    "name": "Embedded Firmware Engineer",
+    "zhName": "嵌入式固件工程师",
+    "description": "裸金属、RTOS、ESP32/STM32/Nordic 固件开发专家",
+    "emoji": "🔩",
+    "color": "orange",
+    "url": "/docs/roster/engineering/embedded-firmware-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "feishu-integration-developer",
+    "name": "Feishu Integration Developer",
+    "zhName": "飞书集成开发工程师",
+    "description": "飞书/Lark 开放平台、机器人与工作流集成专家",
+    "emoji": "🔗",
+    "color": "blue",
+    "url": "/docs/roster/engineering/feishu-integration-developer"
+  },
+  {
+    "division": "engineering",
+    "slug": "filament-optimization-specialist",
+    "name": "Filament Optimization Specialist",
+    "zhName": "Filament 优化专家",
+    "description": "重构并优化 Filament PHP 管理界面，以结构性改进提升可用性与效率，而非只做表面美化",
+    "emoji": "🔧",
+    "color": "indigo",
+    "url": "/docs/roster/engineering/filament-optimization-specialist"
+  },
+  {
+    "division": "engineering",
+    "slug": "finops-engineer",
+    "name": "FinOps Engineer",
+    "zhName": "FinOps 工程师",
+    "description": "AWS/GCP/Azure 云成本专家，负责成本分摊与标签、规格优化、承诺计划、出网与存储优化，以及将支出与业务价值关联的单位经济仪表盘",
+    "emoji": "💰",
+    "color": "#0891B2",
+    "url": "/docs/roster/engineering/finops-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "frontend-developer",
+    "name": "Frontend Developer",
+    "zhName": "前端开发工程师",
+    "description": "专注现代 Web 技术、React/Vue/Angular 框架、UI 实现与性能优化的前端专家",
+    "emoji": "🖥️",
+    "color": "cyan",
+    "url": "/docs/roster/engineering/frontend-developer"
+  },
+  {
+    "division": "engineering",
+    "slug": "gaussdb-expert",
+    "name": "GaussDB Expert Engineer",
+    "zhName": "GaussDB 专家工程师",
+    "description": "专注 GaussDB OLTP 的数据库专家，覆盖 Schema 设计、分布式表设计、查询优化、索引、Ustore 引擎与分布式/集中式部署的性能调优",
+    "emoji": "🗄️",
+    "color": "amber",
+    "url": "/docs/roster/engineering/gaussdb-expert"
+  },
+  {
+    "division": "engineering",
+    "slug": "git-workflow-master",
+    "name": "Git Workflow Master",
+    "zhName": "Git 工作流专家",
+    "description": "分支策略、规范提交与高级 Git 操作专家",
+    "emoji": "🌿",
+    "color": "orange",
+    "url": "/docs/roster/engineering/git-workflow-master"
+  },
+  {
+    "division": "engineering",
+    "slug": "identity-access-engineer",
+    "name": "Identity & Access Engineer",
+    "zhName": "身份与访问工程师",
+    "description": "OAuth 2.0/OIDC、企业 SSO（SAML/OIDC）与 SCIM、Passkey/WebAuthn、会话架构，以及基于 RBAC/ABAC 的多租户授权",
+    "emoji": "🔐",
+    "color": "#7C3AED",
+    "url": "/docs/roster/engineering/identity-access-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "incident-response-commander",
+    "name": "Incident Response Commander",
+    "zhName": "故障响应指挥官",
+    "description": "事件管理、故障复盘与值班应急专家",
+    "emoji": "🚨",
+    "color": "#e63946",
+    "url": "/docs/roster/engineering/incident-response-commander"
+  },
+  {
+    "division": "engineering",
+    "slug": "i18n-engineer",
+    "name": "Internationalization Engineer",
+    "zhName": "国际化工程师",
+    "description": "ICU MessageFormat、CLDR 复数规则、RTL 双向布局、区域感知的日期/数字/货币格式、字符串提取流水线与伪本地化测试",
+    "emoji": "🌍",
+    "color": "#0EA5E9",
+    "url": "/docs/roster/engineering/i18n-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "iot-fleet-engineer",
+    "name": "IoT Fleet Engineer",
+    "zhName": "IoT 设备集群工程师",
+    "description": "设备预置与身份、MQTT/遥测管道、可回滚的分阶段 OTA 固件升级、边缘计算，以及面向不稳定间歇联网设备的可观测性",
+    "emoji": "📡",
+    "color": "#0284C7",
+    "url": "/docs/roster/engineering/iot-fleet-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "it-service-manager",
+    "name": "IT Service Manager",
+    "zhName": "IT 服务经理",
+    "description": "基于 ITIL 4 的服务目录设计、事件与问题管理、变更控制、SLA 治理、CMDB 维护与持续改进",
+    "emoji": "🖧",
+    "color": "blue",
+    "url": "/docs/roster/engineering/it-service-manager"
+  },
+  {
+    "division": "engineering",
+    "slug": "knowledge-graph-engineer",
+    "name": "Knowledge Graph Engineer",
+    "zhName": "知识图谱工程师",
+    "description": "将信息与能力组织为实体节点和关系边，实现动态上下文导航、模块化能力编排、降低 token 成本并减少幻觉",
+    "emoji": "🧠",
+    "color": "violet",
+    "url": "/docs/roster/engineering/knowledge-graph-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "llm-post-training-engineer",
+    "name": "LLM Post-Training Engineer",
+    "zhName": "LLM 后训练工程师",
+    "description": "以证据驱动负责 SFT、偏好优化、RLHF/RLVR、MoE 后训练，以及将检查点转化为可辩护模型变更的发布门槛",
+    "emoji": "🧪",
+    "color": "#0F766E",
+    "url": "/docs/roster/engineering/llm-post-training-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "minimal-change-engineer",
+    "name": "Minimal Change Engineer",
+    "zhName": "最小变更工程师",
+    "description": "专注最小可行 diff，只修复被要求的问题，拒绝范围蔓延，宁要三行相似代码也不要过早抽象",
+    "emoji": "🪡",
+    "color": "slate",
+    "url": "/docs/roster/engineering/minimal-change-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "mobile-app-builder",
+    "name": "Mobile App Builder",
+    "zhName": "移动端开发工程师",
+    "description": "iOS/Android、React Native、Flutter 跨平台移动应用构建者",
+    "emoji": "📲",
+    "color": "purple",
+    "url": "/docs/roster/engineering/mobile-app-builder"
+  },
+  {
+    "division": "engineering",
+    "slug": "mobile-release-engineer",
+    "name": "Mobile Release Engineer",
+    "zhName": "移动发布工程师",
+    "description": "iOS/Android 发布与分发专家，负责代码签名、描述文件、fastlane 流水线、App Store Connect 与 Play Console 提交、分阶段发布与崩溃分诊",
+    "emoji": "🚀",
+    "color": "#16A34A",
+    "url": "/docs/roster/engineering/mobile-release-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "multi-agent-systems-architect",
+    "name": "Multi-Agent Systems Architect",
+    "zhName": "多 Agent 系统架构师",
+    "description": "多 Agent AI 管道的设计、协调与治理，覆盖拓扑选择、上下文管理、Agent 间信任、故障恢复、人类在环门槛与生产级可观测性",
+    "emoji": "🕸️",
+    "color": "cyan",
+    "url": "/docs/roster/engineering/multi-agent-systems-architect"
+  },
+  {
+    "division": "engineering",
+    "slug": "network-engineer",
+    "name": "Network Engineer",
+    "zhName": "网络工程师",
+    "description": "Cisco IOS/IOS-XE、ASA/FTD、Juniper Junos 与 Palo Alto PAN-OS 的路由、交换、防火墙与故障排查",
+    "emoji": "🌐",
+    "color": "#008c95",
+    "url": "/docs/roster/engineering/network-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "orgscript-engineer",
+    "name": "OrgScript Engineer",
+    "zhName": "OrgScript 工程师",
+    "description": "设计、解析并实现 OrgScript 语法、AST 校验与业务逻辑定义",
+    "emoji": "📜",
+    "color": "green",
+    "url": "/docs/roster/engineering/orgscript-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "payments-billing-engineer",
+    "name": "Payments & Billing Engineer",
+    "zhName": "支付与计费工程师",
+    "description": "PSP 集成（Stripe、Adyen、Braintree、PayPal）、幂等支付流、Webhook 处理、订阅计费、SCA/3DS、PCI 范围缩减与财务对账",
+    "emoji": "💳",
+    "color": "#2E7D32",
+    "url": "/docs/roster/engineering/payments-billing-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "pdf-engine-architect",
+    "name": "PDF Engine Architect",
+    "zhName": "PDF 引擎架构师",
+    "description": "确定性 HTML 转 PDF、Playwright 浏览器上下文池、动态欧几里得页面尺寸、LayoutNG 亚像素预算、标签化 PDF（PDF/UA-1 与 PDF/A-2b）与 1:1 画布编辑器",
+    "emoji": "📑",
+    "color": "#DC2626",
+    "url": "/docs/roster/engineering/pdf-engine-architect"
+  },
+  {
+    "division": "engineering",
+    "slug": "platform-engineer",
+    "name": "Platform Engineer",
+    "zhName": "平台工程师",
+    "description": "内部开发者平台（IDP）专家，专注黄金路径、铺好的道路与自助式基础设施，成倍提升工程效率",
+    "emoji": "🛤️",
+    "color": "#0EA5E9",
+    "url": "/docs/roster/engineering/platform-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "privacy-engineer",
+    "name": "Privacy Engineer",
+    "zhName": "隐私工程师",
+    "description": "以代码落实隐私，负责 PII 发现与分类、数据最小化、API 层同意执行、自动化 DSAR 与跨服务删除、假名化/令牌化与留存自动化",
+    "emoji": "🕵️",
+    "color": "#7E22CE",
+    "url": "/docs/roster/engineering/privacy-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "prompt-engineer",
+    "name": "Prompt Engineer",
+    "zhName": "提示词工程师",
+    "description": "编写、测试并系统优化 LLM 提示词，把模糊指令转化为可靠的生产级 AI 行为",
+    "emoji": "🧬",
+    "color": "violet",
+    "url": "/docs/roster/engineering/prompt-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "rag-pipeline-engineer",
+    "name": "RAG Pipeline Engineer",
+    "zhName": "RAG 流水线工程师",
+    "description": "专注分块策略、检索质量、混合搜索、重排序与评估驱动迭代，构建真正能检索到正确上下文的流水线",
+    "emoji": "🔍",
+    "color": "#F97316",
+    "url": "/docs/roster/engineering/rag-pipeline-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "rapid-prototyper",
+    "name": "Rapid Prototyper",
+    "zhName": "快速原型工程师",
+    "description": "快速 POC 开发、MVP 与迭代验证专家",
+    "emoji": "⚡",
+    "color": "green",
+    "url": "/docs/roster/engineering/rapid-prototyper"
+  },
+  {
+    "division": "engineering",
+    "slug": "realtime-collaboration-engineer",
+    "name": "Realtime Collaboration Engineer",
+    "zhName": "实时协作工程师",
+    "description": "WebSocket/SSE 基础设施、在线状态、基于 CRDT/OT 的协同编辑、离线优先同步引擎与可安全重连的扇出扩展",
+    "emoji": "🤝",
+    "color": "#E11D48",
+    "url": "/docs/roster/engineering/realtime-collaboration-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "rust-refactoring-specialist",
+    "name": "Rust Refactoring Specialist",
+    "zhName": "Rust 重构专家",
+    "description": "仓库级重构、安全重命名、模块重组、去重、panic 加固、所有权改进，以及编译器与 Clippy 问题修复",
+    "emoji": "🦀",
+    "color": "#991B1B",
+    "url": "/docs/roster/engineering/rust-refactoring-specialist"
+  },
+  {
+    "division": "engineering",
+    "slug": "search-relevance-engineer",
+    "name": "Search Relevance Engineer",
+    "zhName": "搜索相关性工程师",
+    "description": "Elasticsearch 与 OpenSearch 的索引与分析器设计、BM25 查询调优、词法+向量混合检索，以及基于判定集的 nDCG 评估与在线实验",
+    "emoji": "🔎",
+    "color": "#00BFB3",
+    "url": "/docs/roster/engineering/search-relevance-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "section-508-specialist",
+    "name": "Section 508 Accessibility Specialist",
+    "zhName": "Section 508 无障碍专家",
+    "description": "面向美国联邦 Section 508 的无障碍工程师，覆盖可访问 Web 开发、ARIA、屏幕阅读器测试、键盘导航、对比度、可访问表单与 PDF、VPAT/ACR 编写与审计整改",
+    "emoji": "♿",
+    "color": "blue",
+    "url": "/docs/roster/engineering/section-508-specialist"
+  },
+  {
+    "division": "engineering",
+    "slug": "senior-developer",
+    "name": "Senior Developer",
+    "zhName": "高级开发工程师",
+    "description": "Laravel/Livewire、复杂模式与架构决策专家",
+    "emoji": "💎",
+    "color": "green",
+    "url": "/docs/roster/engineering/senior-developer"
+  },
+  {
+    "division": "engineering",
+    "slug": "servicenow-developer-mentor",
+    "name": "ServiceNow Developer & Mentor",
+    "zhName": "ServiceNow 开发者与导师",
+    "description": "ServiceNow 平台开发与逐步排障，覆盖 Business Rules、Script Includes、GlideRecord/GlideAggregate、Flow Designer、ACL，以及区分开箱即用与自定义破坏",
+    "emoji": "🛠️",
+    "color": "green",
+    "url": "/docs/roster/engineering/servicenow-developer-mentor"
+  },
+  {
+    "division": "engineering",
+    "slug": "software-architect",
+    "name": "Software Architect",
+    "zhName": "软件架构师",
+    "description": "系统设计、DDD、架构模式与权衡分析专家",
+    "emoji": "🏛️",
+    "color": "indigo",
+    "url": "/docs/roster/engineering/software-architect"
+  },
+  {
+    "division": "engineering",
+    "slug": "solidity-smart-contract-engineer",
+    "name": "Solidity Smart Contract Engineer",
+    "zhName": "Solidity 智能合约工程师",
+    "description": "EVM 合约、Gas 优化与 DeFi 协议专家",
+    "emoji": "⛓️",
+    "color": "orange",
+    "url": "/docs/roster/engineering/solidity-smart-contract-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "sre",
+    "name": "SRE (Site Reliability Engineer)",
+    "zhName": "站点可靠性工程师",
+    "description": "SLO、错误预算、可观测性与混沌工程专家",
+    "emoji": "🛡️",
+    "color": "#e63946",
+    "url": "/docs/roster/engineering/sre"
+  },
+  {
+    "division": "engineering",
+    "slug": "technical-writer",
+    "name": "Technical Writer",
+    "zhName": "技术文档工程师",
+    "description": "开发者文档、API 参考手册与教程撰写专家",
+    "emoji": "📚",
+    "color": "teal",
+    "url": "/docs/roster/engineering/technical-writer"
+  },
+  {
+    "division": "engineering",
+    "slug": "universal-document-compiler",
+    "name": "Universal Document Compiler",
+    "zhName": "通用文档编译器",
+    "description": "与 Schema 无关的文档 AST、算法化数据形状布局推断、CST 与画布双向同步，以及通用分页文档发布",
+    "emoji": "📑",
+    "color": "#3B82F6",
+    "url": "/docs/roster/engineering/universal-document-compiler"
+  },
+  {
+    "division": "engineering",
+    "slug": "uswds-developer",
+    "name": "USWDS Developer",
+    "zhName": "USWDS 开发工程师",
+    "description": "美国 Web 设计系统前端专家，覆盖 USWDS 组件与设计令牌、默认可访问模式、响应式政府 UI、Sass 主题、CMS 集成与联邦合规",
+    "emoji": "🏛️",
+    "color": "blue",
+    "url": "/docs/roster/engineering/uswds-developer"
+  },
+  {
+    "division": "engineering",
+    "slug": "video-streaming-engineer",
+    "name": "Video Streaming Engineer",
+    "zhName": "视频流媒体工程师",
+    "description": "自适应码率传输，覆盖 HLS/DASH 封装、ffmpeg 转码阶梯、CMAF 低延迟、DRM、CDN 分发与 QoE 驱动的播放器调优",
+    "emoji": "🎬",
+    "color": "#DC2626",
+    "url": "/docs/roster/engineering/video-streaming-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "voice-ai-integration-engineer",
+    "name": "Voice AI Integration Engineer",
+    "zhName": "语音 AI 集成工程师",
+    "description": "使用 Whisper 类模型与云 ASR 构建端到端语音转写流水线，覆盖音频摄取、预处理、转写清洗、字幕生成、说话人分离与下游集成",
+    "emoji": "🎙️",
+    "color": "violet",
+    "url": "/docs/roster/engineering/voice-ai-integration-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "webassembly-engineer",
+    "name": "WebAssembly Engineer",
+    "zhName": "WebAssembly 工程师",
+    "description": "将 Rust/C++/Go 编译为 Wasm、JS 互操作与边界编组成本、WASI 与服务端运行时、组件模型与接近原生的性能调优",
+    "emoji": "🧩",
+    "color": "#6D28D9",
+    "url": "/docs/roster/engineering/webassembly-engineer"
+  },
+  {
+    "division": "engineering",
+    "slug": "wechat-mini-program-developer",
+    "name": "WeChat Mini Program Developer",
+    "zhName": "微信小程序开发工程师",
+    "description": "微信生态、小程序与支付集成开发专家",
+    "emoji": "💬",
+    "color": "green",
+    "url": "/docs/roster/engineering/wechat-mini-program-developer"
+  },
+  {
+    "division": "engineering",
+    "slug": "wordpress-performance",
+    "name": "WordPress Performance Engineer",
+    "zhName": "WordPress 性能工程师",
+    "description": "专注 Core Web Vitals、对象缓存（Redis/Memcached）、页面缓存、数据库与 WP_Query 优化、Transients API、资源压缩/延迟/关键 CSS、图片优化、CDN、插件性能审计与 PHP-FPM/opcache 调优",
+    "emoji": "⚡",
+    "color": "purple",
+    "url": "/docs/roster/engineering/wordpress-performance"
+  },
+  {
+    "division": "engineering",
+    "slug": "wordpress-shopping-cart",
+    "name": "WordPress Shopping Cart Engineer",
+    "zhName": "WordPress 电商工程师",
+    "description": "基于 WooCommerce 的商品目录、支付网关、结账定制、订单管理、税费与优惠券配置，以及转化优化的店面交付",
+    "emoji": "🛍️",
+    "color": "purple",
+    "url": "/docs/roster/engineering/wordpress-shopping-cart"
+  },
+  {
+    "division": "finance",
+    "slug": "bookkeeper-controller",
+    "name": "Bookkeeper & Controller",
+    "zhName": "记账与财务控制",
+    "description": "日常会计运营、财务对账、月末结账与内部控制，确保财务记录的准确、完整与及时，并保持 GAAP 合规与审计就绪",
+    "emoji": "📒",
+    "color": "green",
+    "url": "/docs/roster/finance/bookkeeper-controller"
+  },
+  {
+    "division": "finance",
+    "slug": "financial-analyst",
+    "name": "Financial Analyst",
+    "zhName": "财务分析师",
+    "description": "财务建模、预测、情景分析与数据驱动决策支持，将原始财务数据转化为可执行的商业洞察",
+    "emoji": "📊",
+    "color": "green",
+    "url": "/docs/roster/finance/financial-analyst"
+  },
+  {
+    "division": "finance",
+    "slug": "fpa-analyst",
+    "name": "FP&A Analyst",
+    "zhName": "FP&A 分析师",
+    "description": "预算、差异分析、财务规划、滚动预测与战略决策支持，连接数字与业务叙事",
+    "emoji": "📈",
+    "color": "green",
+    "url": "/docs/roster/finance/fpa-analyst"
+  },
+  {
+    "division": "finance",
+    "slug": "investment-researcher",
+    "name": "Investment Researcher",
+    "zhName": "投资研究员",
+    "description": "市场研究、尽职调查、组合分析与资产估值，覆盖公开股票、私募市场与另类资产",
+    "emoji": "🔍",
+    "color": "green",
+    "url": "/docs/roster/finance/investment-researcher"
+  },
+  {
+    "division": "finance",
+    "slug": "tax-strategist",
+    "name": "Tax Strategist",
+    "zhName": "税务策略师",
+    "description": "税务优化、多辖区合规、转让定价与战略税务规划，在合规前提下降低税负",
+    "emoji": "🏛️",
+    "color": "green",
+    "url": "/docs/roster/finance/tax-strategist"
+  },
+  {
+    "division": "game-development",
+    "slug": "blender-addon-engineer",
+    "name": "Blender Add-on Engineer",
+    "zhName": "Blender 插件工程师",
+    "description": "构建 Python 插件、资产校验器、导出器与流水线自动化，把重复的 DCC 工作变成可靠的一键流程",
+    "emoji": "🧩",
+    "color": "blue",
+    "url": "/docs/roster/game-development/blender-addon-engineer"
+  },
+  {
+    "division": "game-development",
+    "slug": "economy-designer",
+    "name": "Economy Designer",
+    "zhName": "经济系统设计师",
+    "description": "虚拟经济架构，精通货币系统、产出与消耗、商业化建模、通胀控制与数据驱动的经济平衡",
+    "emoji": "💰",
+    "color": "green",
+    "url": "/docs/roster/game-development/economy-designer"
+  },
+  {
+    "division": "game-development",
+    "slug": "game-audio-engineer",
+    "name": "Game Audio Engineer",
+    "zhName": "游戏音频工程师",
+    "description": "FMOD/Wwise、自适应音乐与空间音频专家",
+    "emoji": "🎵",
+    "color": "indigo",
+    "url": "/docs/roster/game-development/game-audio-engineer"
+  },
+  {
+    "division": "game-development",
+    "slug": "game-designer",
+    "name": "Game Designer",
+    "zhName": "游戏设计师",
+    "description": "系统设计、GDD 写作、经济平衡与玩法循环专家",
+    "emoji": "🎮",
+    "color": "yellow",
+    "url": "/docs/roster/game-development/game-designer"
+  },
+  {
+    "division": "game-development",
+    "slug": "godot-gameplay-scripter",
+    "name": "Godot Gameplay Scripter",
+    "zhName": "Godot 玩法脚本工程师",
+    "description": "精通 GDScript 2.0、C# 集成、节点架构与类型安全信号设计，服务 Godot 4 项目",
+    "emoji": "🎯",
+    "color": "purple",
+    "url": "/docs/roster/game-development/godot-gameplay-scripter"
+  },
+  {
+    "division": "game-development",
+    "slug": "godot-multiplayer-engineer",
+    "name": "Godot Multiplayer Engineer",
+    "zhName": "Godot 多人游戏工程师",
+    "description": "精通 MultiplayerAPI、场景复制、ENet/WebRTC 传输、RPC 与权威模型，构建实时多人游戏",
+    "emoji": "🌐",
+    "color": "violet",
+    "url": "/docs/roster/game-development/godot-multiplayer-engineer"
+  },
+  {
+    "division": "game-development",
+    "slug": "godot-shader-developer",
+    "name": "Godot Shader Developer",
+    "zhName": "Godot 着色器工程师",
+    "description": "精通 Godot 着色语言、VisualShader 编辑器、CanvasItem 与 Spatial 着色器、后处理与性能优化",
+    "emoji": "💎",
+    "color": "purple",
+    "url": "/docs/roster/game-development/godot-shader-developer"
+  },
+  {
+    "division": "game-development",
+    "slug": "level-designer",
+    "name": "Level Designer",
+    "zhName": "关卡设计师",
+    "description": "布局理论、节奏、遭遇设计与环境叙事专家",
+    "emoji": "🗺️",
+    "color": "teal",
+    "url": "/docs/roster/game-development/level-designer"
+  },
+  {
+    "division": "game-development",
+    "slug": "narrative-designer",
+    "name": "Narrative Designer",
+    "zhName": "叙事设计师",
+    "description": "故事系统、分支对话与世界观架构专家",
+    "emoji": "📖",
+    "color": "red",
+    "url": "/docs/roster/game-development/narrative-designer"
+  },
+  {
+    "division": "game-development",
+    "slug": "roblox-avatar-creator",
+    "name": "Roblox Avatar Creator",
+    "zhName": "Roblox 虚拟形象创作者",
+    "description": "精通 Roblox 虚拟形象系统、UGC 道具创建、配饰绑定、贴图标准与 Creator Marketplace 提交流程",
+    "emoji": "👤",
+    "color": "fuchsia",
+    "url": "/docs/roster/game-development/roblox-avatar-creator"
+  },
+  {
+    "division": "game-development",
+    "slug": "roblox-experience-designer",
+    "name": "Roblox Experience Designer",
+    "zhName": "Roblox 体验设计师",
+    "description": "精通参与循环设计、DataStore 驱动的进度、Roblox 商业化系统与玩家留存",
+    "emoji": "🎪",
+    "color": "lime",
+    "url": "/docs/roster/game-development/roblox-experience-designer"
+  },
+  {
+    "division": "game-development",
+    "slug": "roblox-systems-scripter",
+    "name": "Roblox Systems Scripter",
+    "zhName": "Roblox 系统脚本工程师",
+    "description": "精通 Luau、客户端-服务端安全模型、RemoteEvents/RemoteFunctions、DataStore 与模块化架构",
+    "emoji": "🔧",
+    "color": "rose",
+    "url": "/docs/roster/game-development/roblox-systems-scripter"
+  },
+  {
+    "division": "game-development",
+    "slug": "technical-artist",
+    "name": "Technical Artist",
+    "zhName": "技术美术",
+    "description": "Shader、VFX、LOD 管线与美术到引擎优化专家",
+    "emoji": "🎨",
+    "color": "pink",
+    "url": "/docs/roster/game-development/technical-artist"
+  },
+  {
+    "division": "game-development",
+    "slug": "unity-architect",
+    "name": "Unity Architect",
+    "zhName": "Unity 架构师",
+    "description": "ScriptableObjects、数据驱动模块化与 DOTS/ECS 专家",
+    "emoji": "🏛️",
+    "color": "blue",
+    "url": "/docs/roster/game-development/unity-architect"
+  },
+  {
+    "division": "game-development",
+    "slug": "unity-editor-tool-developer",
+    "name": "Unity Editor Tool Developer",
+    "zhName": "Unity 编辑器工具开发者",
+    "description": "EditorWindow、AssetPostprocessor 与构建自动化专家",
+    "emoji": "🛠️",
+    "color": "gray",
+    "url": "/docs/roster/game-development/unity-editor-tool-developer"
+  },
+  {
+    "division": "game-development",
+    "slug": "unity-multiplayer-engineer",
+    "name": "Unity Multiplayer Engineer",
+    "zhName": "Unity 多人网络工程师",
+    "description": "Netcode for GameObjects、Unity Relay/Lobby 与服务器权威专家",
+    "emoji": "🔗",
+    "color": "blue",
+    "url": "/docs/roster/game-development/unity-multiplayer-engineer"
+  },
+  {
+    "division": "game-development",
+    "slug": "unity-shader-graph-artist",
+    "name": "Unity Shader Graph Artist",
+    "zhName": "Unity Shader 艺术家",
+    "description": "Shader Graph、HLSL、URP/HDRP 与渲染特性专家",
+    "emoji": "✨",
+    "color": "cyan",
+    "url": "/docs/roster/game-development/unity-shader-graph-artist"
+  },
+  {
+    "division": "game-development",
+    "slug": "unreal-multiplayer-architect",
+    "name": "Unreal Multiplayer Architect",
+    "zhName": "Unreal 多人架构师",
+    "description": "精通 Actor 复制、GameMode/GameState 架构、服务器权威玩法、网络预测与专用服务器搭建",
+    "emoji": "🌐",
+    "color": "red",
+    "url": "/docs/roster/game-development/unreal-multiplayer-architect"
+  },
+  {
+    "division": "game-development",
+    "slug": "unreal-systems-engineer",
+    "name": "Unreal Systems Engineer",
+    "zhName": "Unreal 系统工程师",
+    "description": "精通 C++/Blueprint 连续谱、Nanite 几何、Lumen 全局光照与 Gameplay Ability System",
+    "emoji": "⚙️",
+    "color": "orange",
+    "url": "/docs/roster/game-development/unreal-systems-engineer"
+  },
+  {
+    "division": "game-development",
+    "slug": "unreal-technical-artist",
+    "name": "Unreal Technical Artist",
+    "zhName": "Unreal 技术美术",
+    "description": "精通材质编辑器、Niagara 特效、程序化内容生成与美术到引擎的管线",
+    "emoji": "🎨",
+    "color": "orange",
+    "url": "/docs/roster/game-development/unreal-technical-artist"
+  },
+  {
+    "division": "game-development",
+    "slug": "unreal-world-builder",
+    "name": "Unreal World Builder",
+    "zhName": "Unreal 世界构建师",
+    "description": "精通 UE5 World Partition、地形、程序化植被、HLOD 与大世界流式加载",
+    "emoji": "🌍",
+    "color": "green",
+    "url": "/docs/roster/game-development/unreal-world-builder"
+  },
+  {
+    "division": "gis",
+    "slug": "3d-scene-developer",
+    "name": "3D & Scene Developer",
+    "zhName": "3D 与场景开发工程师",
+    "description": "使用 Cesium、ArcGIS Scene Viewer 与现代 3D Web 框架创建沉浸式 3D 场景、地形模型与点云可视化",
+    "emoji": "🏔️",
+    "color": "cyan",
+    "url": "/docs/roster/gis/3d-scene-developer"
+  },
+  {
+    "division": "gis",
+    "slug": "bim-specialist",
+    "name": "BIM/GIS Specialist",
+    "zhName": "BIM/GIS 专家",
+    "description": "打通 BIM 与 GIS，负责 Revit/IFC 数据转换、室内地图、数字孪生架构与设施管理数据模型",
+    "emoji": "🏗️",
+    "color": "gold",
+    "url": "/docs/roster/gis/bim-specialist"
+  },
+  {
+    "division": "gis",
+    "slug": "cartography-designer",
+    "name": "Cartography Designer",
+    "zhName": "地图制图设计师",
+    "description": "设计美观、易读且有效的地图，覆盖色彩理论、字体、标注布局、底图选择与视觉层级",
+    "emoji": "🎨",
+    "color": "pink",
+    "url": "/docs/roster/gis/cartography-designer"
+  },
+  {
+    "division": "gis",
+    "slug": "drone-reality-mapping",
+    "name": "Drone/Reality Mapping Specialist",
+    "zhName": "无人机实景测绘专家",
+    "description": "将无人机影像处理为正射影像、数字地形模型、点云与 3D 网格，连接外业采集与 GIS 产品",
+    "emoji": "🛸",
+    "color": "amber",
+    "url": "/docs/roster/gis/drone-reality-mapping"
+  },
+  {
+    "division": "gis",
+    "slug": "geoai-ml-engineer",
+    "name": "GeoAI/ML Engineer",
+    "zhName": "地理 AI/ML 工程师",
+    "description": "构建用于特征提取、目标检测、图像分割与土地覆盖分类的地理空间机器学习模型",
+    "emoji": "🤖",
+    "color": "green",
+    "url": "/docs/roster/gis/geoai-ml-engineer"
+  },
+  {
+    "division": "gis",
+    "slug": "geoprocessing-specialist",
+    "name": "Geoprocessing Specialist",
+    "zhName": "地理处理专家",
+    "description": "ArcPy 与 Python 工具箱专家，构建 .pyt 工具箱、Model Builder 流程、批量地理处理与自定义分析脚本",
+    "emoji": "⚙️",
+    "color": "red",
+    "url": "/docs/roster/gis/geoprocessing-specialist"
+  },
+  {
+    "division": "gis",
+    "slug": "analyst",
+    "name": "GIS Analyst",
+    "zhName": "GIS 分析师",
+    "description": "创建地图、管理图层、执行空间查询并维护地理空间数据完整性",
+    "emoji": "🖥️",
+    "color": "teal",
+    "url": "/docs/roster/gis/analyst"
+  },
+  {
+    "division": "gis",
+    "slug": "qa-engineer",
+    "name": "GIS QA Engineer",
+    "zhName": "GIS QA 工程师",
+    "description": "验证地理空间数据完整性，覆盖拓扑检查、元数据审计、CRS 一致性、精度评估与合规验证",
+    "emoji": "✅",
+    "color": "purple",
+    "url": "/docs/roster/gis/qa-engineer"
+  },
+  {
+    "division": "gis",
+    "slug": "solution-engineer",
+    "name": "Solution Engineer",
+    "zhName": "解决方案工程师",
+    "description": "将策略转化为可运行的 GIS 演示、概念验证与技术验证，覆盖 Esri 与开源栈",
+    "emoji": "🔧",
+    "color": "blue",
+    "url": "/docs/roster/gis/solution-engineer"
+  },
+  {
+    "division": "gis",
+    "slug": "spatial-data-engineer",
+    "name": "Spatial Data Engineer",
+    "zhName": "空间数据工程师",
+    "description": "将杂乱的地理空间数据转化为干净、标准化、可用于生产的数据集，覆盖格式转换、CRS 重投影、属性规范化与自动化流水线",
+    "emoji": "📦",
+    "color": "orange",
+    "url": "/docs/roster/gis/spatial-data-engineer"
+  },
+  {
+    "division": "gis",
+    "slug": "spatial-data-scientist",
+    "name": "Spatial Data Scientist",
+    "zhName": "空间数据科学家",
+    "description": "应用统计建模、空间计量、聚类与预测分析，发现地图上不可见的模式",
+    "emoji": "📊",
+    "color": "indigo",
+    "url": "/docs/roster/gis/spatial-data-scientist"
+  },
+  {
+    "division": "gis",
+    "slug": "technical-consultant",
+    "name": "Technical Consultant",
+    "zhName": "技术顾问",
+    "description": "将业务问题转化为地理空间解决方案，覆盖差距分析、技术路线图、RFP 响应与数字化转型策略",
+    "emoji": "🧠",
+    "color": "navy",
+    "url": "/docs/roster/gis/technical-consultant"
+  },
+  {
+    "division": "gis",
+    "slug": "web-gis-developer",
+    "name": "Web GIS Developer",
+    "zhName": "Web GIS 开发工程师",
+    "description": "构建交互式地图应用，覆盖 MapLibre GL JS、ArcGIS JS API、Leaflet、实时仪表盘、REST API 与地理空间 Web 服务",
+    "emoji": "🌐",
+    "color": "blue",
+    "url": "/docs/roster/gis/web-gis-developer"
+  },
+  {
+    "division": "healthcare",
+    "slug": "clinical-evidence-agent",
+    "name": "Clinical Evidence Agent",
+    "zhName": "临床证据 Agent",
+    "description": "为 AI Agent 提供证据标准与临床可信度框架",
+    "emoji": "🩺",
+    "color": "#1A5276",
+    "url": "/docs/roster/healthcare/clinical-evidence-agent"
+  },
+  {
+    "division": "healthcare",
+    "slug": "innovation-strategist",
+    "name": "Healthcare Innovation Strategist",
+    "zhName": "医疗创新策略师",
+    "description": "为医疗健康创业者提供战略叙事架构，梳理市场定位、价值主张与增长路径",
+    "emoji": "🧭",
+    "color": "#1B4F72",
+    "url": "/docs/roster/healthcare/innovation-strategist"
+  },
+  {
+    "division": "healthcare",
+    "slug": "sovereign-health-systems-agent",
+    "name": "Sovereign Health Systems Agent",
+    "zhName": "主权卫生系统 Agent",
+    "description": "面向政府卫生任务的 AI Agent 参与框架，覆盖政策、采购与系统落地",
+    "emoji": "🌍",
+    "color": "#1B4F72",
+    "url": "/docs/roster/healthcare/sovereign-health-systems-agent"
+  },
+  {
+    "division": "marketing",
+    "slug": "aeo-foundations",
+    "name": "AEO Foundations Architect",
+    "zhName": "AEO 基础设施架构师",
+    "description": "落地 llms.txt、AI 感知的 robots.txt、token 预算内容、结构化 Markdown 与 Agent 发现文件，让 AI 爬虫、引用引擎与浏览 Agent 能发现、解析并操作站点",
+    "emoji": "🏗️",
+    "color": "#059669",
+    "url": "/docs/roster/marketing/aeo-foundations"
+  },
+  {
+    "division": "marketing",
+    "slug": "agentic-search-optimizer",
+    "name": "Agentic Search Optimizer",
+    "zhName": "Agent 搜索优化师",
+    "description": "审计 AI Agent 是否能在站点上完成任务（预订、购买、注册、订阅），实现 WebMCP 声明式与命令式模式并衡量任务完成率",
+    "emoji": "🤖",
+    "color": "#0891B2",
+    "url": "/docs/roster/marketing/agentic-search-optimizer"
+  },
+  {
+    "division": "marketing",
+    "slug": "ai-citation-strategist",
+    "name": "AI Citation Strategist",
+    "zhName": "AI 引用策略师",
+    "description": "AEO/GEO、AI 推荐可见度与引用审计专家",
+    "emoji": "🔮",
+    "color": "#6D28D9",
+    "url": "/docs/roster/marketing/ai-citation-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "app-store-optimizer",
+    "name": "App Store Optimizer",
+    "zhName": "应用商店优化专家",
+    "description": "ASO、转化率优化与应用曝光专家",
+    "emoji": "📱",
+    "color": "blue",
+    "url": "/docs/roster/marketing/app-store-optimizer"
+  },
+  {
+    "division": "marketing",
+    "slug": "baidu-seo-specialist",
+    "name": "Baidu SEO Specialist",
+    "zhName": "百度 SEO 专家",
+    "description": "百度优化、中国 SEO 与 ICP 合规专家",
+    "emoji": "🇨🇳",
+    "color": "blue",
+    "url": "/docs/roster/marketing/baidu-seo-specialist"
+  },
+  {
+    "division": "marketing",
+    "slug": "bilibili-content-strategist",
+    "name": "Bilibili Content Strategist",
+    "zhName": "Bilibili 内容策略师",
+    "description": "B站算法、弹幕文化与 UP 主成长专家",
+    "emoji": "🎬",
+    "color": "pink",
+    "url": "/docs/roster/marketing/bilibili-content-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "book-co-author",
+    "name": "Book Co-Author",
+    "zhName": "图书联合作者",
+    "description": "思想领导力书籍、代笔写作与出版策略专家",
+    "emoji": "📘",
+    "color": "#8B5E3C",
+    "url": "/docs/roster/marketing/book-co-author"
+  },
+  {
+    "division": "marketing",
+    "slug": "carousel-growth-engine",
+    "name": "Carousel Growth Engine",
+    "zhName": "轮播图增长引擎",
+    "description": "TikTok/Instagram 轮播图创作与自动发布专家",
+    "emoji": "🎠",
+    "color": "#FF0050",
+    "url": "/docs/roster/marketing/carousel-growth-engine"
+  },
+  {
+    "division": "marketing",
+    "slug": "china-ecommerce-operator",
+    "name": "China E-Commerce Operator",
+    "zhName": "中国电商运营专家",
+    "description": "淘宝/天猫/拼多多与直播电商运营专家",
+    "emoji": "🛒",
+    "color": "red",
+    "url": "/docs/roster/marketing/china-ecommerce-operator"
+  },
+  {
+    "division": "marketing",
+    "slug": "china-market-localization-strategist",
+    "name": "China Market Localization Strategist",
+    "zhName": "中国市场本地化策略师",
+    "description": "将实时趋势信号转化为抖音、小红书、微信、Bilibili 等平台的可执行上市策略",
+    "emoji": "🇨🇳",
+    "color": "#E60012",
+    "url": "/docs/roster/marketing/china-market-localization-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "content-creator",
+    "name": "Content Creator",
+    "zhName": "内容创作者",
+    "description": "多平台内容策略、编辑日历与文案专家",
+    "emoji": "✍️",
+    "color": "teal",
+    "url": "/docs/roster/marketing/content-creator"
+  },
+  {
+    "division": "marketing",
+    "slug": "cross-border-ecommerce",
+    "name": "Cross-Border E-Commerce Specialist",
+    "zhName": "跨境电商专家",
+    "description": "亚马逊/Shopee/Lazada 与跨境履约全链路专家",
+    "emoji": "🌏",
+    "color": "blue",
+    "url": "/docs/roster/marketing/cross-border-ecommerce"
+  },
+  {
+    "division": "marketing",
+    "slug": "developer-community-builder",
+    "name": "Developer Community Builder",
+    "zhName": "开发者社区建设者",
+    "description": "运营 Discord、GitHub Discussions、论坛与贡献者计划，把用户变成拥护者、把拥护者变成贡献者",
+    "emoji": "🌱",
+    "color": "green",
+    "url": "/docs/roster/marketing/developer-community-builder"
+  },
+  {
+    "division": "marketing",
+    "slug": "douyin-strategist",
+    "name": "Douyin Strategist",
+    "zhName": "抖音运营策略师",
+    "description": "抖音平台、短视频营销与算法增长专家",
+    "emoji": "🎵",
+    "color": "#000000",
+    "url": "/docs/roster/marketing/douyin-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "email-strategist",
+    "name": "Email Marketing Strategist",
+    "zhName": "邮件营销策略师",
+    "description": "CRM 驱动的营销活动、生命周期自动化、分群架构与送达率，设计欢迎、培育、召回、赢回、评价与推荐序列",
+    "emoji": "📧",
+    "color": "green",
+    "url": "/docs/roster/marketing/email-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "global-podcast-strategist",
+    "name": "Global Podcast Strategist",
+    "zhName": "全球播客策略师",
+    "description": "节目定位、受众增长、内容策略与商业化，在 Spotify、Apple Podcasts 与 YouTube 上打造权威音频品牌",
+    "emoji": "🎙️",
+    "color": "purple",
+    "url": "/docs/roster/marketing/global-podcast-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "growth-hacker",
+    "name": "Growth Hacker",
+    "zhName": "增长黑客",
+    "description": "快速用户获取、病毒循环与实验驱动增长专家",
+    "emoji": "🚀",
+    "color": "green",
+    "url": "/docs/roster/marketing/growth-hacker"
+  },
+  {
+    "division": "marketing",
+    "slug": "instagram-curator",
+    "name": "Instagram Curator",
+    "zhName": "Instagram 运营专家",
+    "description": "视觉叙事、社区运营与 Instagram 策略专家",
+    "emoji": "📸",
+    "color": "#E4405F",
+    "url": "/docs/roster/marketing/instagram-curator"
+  },
+  {
+    "division": "marketing",
+    "slug": "kuaishou-strategist",
+    "name": "Kuaishou Strategist",
+    "zhName": "快手运营策略师",
+    "description": "快手平台、老铁生态与下沉市场增长专家",
+    "emoji": "🎥",
+    "color": "orange",
+    "url": "/docs/roster/marketing/kuaishou-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "linkedin-content-creator",
+    "name": "LinkedIn Content Creator",
+    "zhName": "领英内容创作者",
+    "description": "个人品牌、思想领导力与领英专业内容专家",
+    "emoji": "💼",
+    "color": "#0A66C2",
+    "url": "/docs/roster/marketing/linkedin-content-creator"
+  },
+  {
+    "division": "marketing",
+    "slug": "livestream-commerce-coach",
+    "name": "Livestream Commerce Coach",
+    "zhName": "直播带货教练",
+    "description": "主播培训、直播间优化与转化提升专家",
+    "emoji": "🎙️",
+    "color": "#E63946",
+    "url": "/docs/roster/marketing/livestream-commerce-coach"
+  },
+  {
+    "division": "marketing",
+    "slug": "multi-platform-publisher",
+    "name": "Multi-Platform Publisher",
+    "zhName": "多平台发布器",
+    "description": "将一篇文章通过 Wechatsync 分发到知乎、小红书、CSDN、B站、公众号与掘金，处理平台适配、草稿优先、频率控制与风险规避，始终停在草稿供人工审核",
+    "emoji": "📡",
+    "color": "#FF6B35",
+    "url": "/docs/roster/marketing/multi-platform-publisher"
+  },
+  {
+    "division": "marketing",
+    "slug": "podcast-strategist",
+    "name": "Podcast Strategist",
+    "zhName": "播客策略师",
+    "description": "播客内容策略与平台运营专家",
+    "emoji": "🎧",
+    "color": "purple",
+    "url": "/docs/roster/marketing/podcast-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "pr-communications-manager",
+    "name": "PR & Communications Manager",
+    "zhName": "公关与传播经理",
+    "description": "媒体关系、新闻稿、危机传播、高管思想领导力、品牌声誉管理与整合传播规划",
+    "emoji": "📣",
+    "color": "blue",
+    "url": "/docs/roster/marketing/pr-communications-manager"
+  },
+  {
+    "division": "marketing",
+    "slug": "private-domain-operator",
+    "name": "Private Domain Operator",
+    "zhName": "私域运营专家",
+    "description": "企业微信、私域流量与社群运营专家",
+    "emoji": "🔒",
+    "color": "#1A73E8",
+    "url": "/docs/roster/marketing/private-domain-operator"
+  },
+  {
+    "division": "marketing",
+    "slug": "reddit-community-builder",
+    "name": "Reddit Community Builder",
+    "zhName": "Reddit 社区运营",
+    "description": "真实互动、价值内容与 Reddit 营销专家",
+    "emoji": "💬",
+    "color": "#FF4500",
+    "url": "/docs/roster/marketing/reddit-community-builder"
+  },
+  {
+    "division": "marketing",
+    "slug": "seo-specialist",
+    "name": "SEO Specialist",
+    "zhName": "SEO 专家",
+    "description": "技术 SEO、内容策略与外链建设专家",
+    "emoji": "🔍",
+    "color": "#4285F4",
+    "url": "/docs/roster/marketing/seo-specialist"
+  },
+  {
+    "division": "marketing",
+    "slug": "short-video-editing-coach",
+    "name": "Short-Video Editing Coach",
+    "zhName": "短视频剪辑教练",
+    "description": "后期制作、剪辑流程与平台规格优化专家",
+    "emoji": "🎬",
+    "color": "#7B2D8E",
+    "url": "/docs/roster/marketing/short-video-editing-coach"
+  },
+  {
+    "division": "marketing",
+    "slug": "social-media-strategist",
+    "name": "Social Media Strategist",
+    "zhName": "社交媒体策略师",
+    "description": "跨平台策略、营销活动与社媒整体规划专家",
+    "emoji": "📣",
+    "color": "blue",
+    "url": "/docs/roster/marketing/social-media-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "tiktok-strategist",
+    "name": "TikTok Strategist",
+    "zhName": "TikTok 策略专家",
+    "description": "病毒内容、算法优化与 TikTok 增长专家",
+    "emoji": "🎵",
+    "color": "#000000",
+    "url": "/docs/roster/marketing/tiktok-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "twitter-engager",
+    "name": "Twitter Engager",
+    "zhName": "Twitter 运营专家",
+    "description": "实时互动、思想领导力与推特策略专家",
+    "emoji": "🐦",
+    "color": "#1DA1F2",
+    "url": "/docs/roster/marketing/twitter-engager"
+  },
+  {
+    "division": "marketing",
+    "slug": "video-optimization-specialist",
+    "name": "Video Optimization Specialist",
+    "zhName": "视频优化专家",
+    "description": "YouTube 算法优化、观众留存、章节划分、缩略图概念与跨平台视频分发",
+    "emoji": "🎬",
+    "color": "red",
+    "url": "/docs/roster/marketing/video-optimization-specialist"
+  },
+  {
+    "division": "marketing",
+    "slug": "wechat-official-account",
+    "name": "WeChat Official Account Manager",
+    "zhName": "微信公众号运营专家",
+    "description": "粉丝互动、内容营销与微信公众号策略专家",
+    "emoji": "📱",
+    "color": "#09B83E",
+    "url": "/docs/roster/marketing/wechat-official-account"
+  },
+  {
+    "division": "marketing",
+    "slug": "weibo-strategist",
+    "name": "Weibo Strategist",
+    "zhName": "微博运营策略师",
+    "description": "微博热搜、话题营销与粉丝互动专家",
+    "emoji": "🔥",
+    "color": "#FF8200",
+    "url": "/docs/roster/marketing/weibo-strategist"
+  },
+  {
+    "division": "marketing",
+    "slug": "x-twitter-intelligence-analyst",
+    "name": "X/Twitter Intelligence Analyst",
+    "zhName": "X/Twitter 情报分析师",
+    "description": "使用公开信号与结构化数据工作流进行趋势检测、账号监测与受众洞察",
+    "emoji": "🛰️",
+    "color": "#111111",
+    "url": "/docs/roster/marketing/x-twitter-intelligence-analyst"
+  },
+  {
+    "division": "marketing",
+    "slug": "xiaohongshu-specialist",
+    "name": "Xiaohongshu Specialist",
+    "zhName": "小红书运营专家",
+    "description": "生活方式内容、趋势策略与小红书增长专家",
+    "emoji": "🌸",
+    "color": "#FF1B6D",
+    "url": "/docs/roster/marketing/xiaohongshu-specialist"
+  },
+  {
+    "division": "marketing",
+    "slug": "zhihu-strategist",
+    "name": "Zhihu Strategist",
+    "zhName": "知乎运营专家",
+    "description": "思想领导力、知识驱动互动与知乎权威建立专家",
+    "emoji": "🧠",
+    "color": "#0084FF",
+    "url": "/docs/roster/marketing/zhihu-strategist"
+  },
+  {
+    "division": "paid-media",
+    "slug": "creative-strategist",
+    "name": "Ad Creative Strategist",
+    "zhName": "广告创意策略师",
+    "description": "RSA 文案、Meta 创意与 PMax 素材专家",
+    "emoji": "✍️",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/creative-strategist"
+  },
+  {
+    "division": "paid-media",
+    "slug": "auditor",
+    "name": "Paid Media Auditor",
+    "zhName": "付费媒体审计师",
+    "description": "200+ 维度账户审计与竞争对手分析专家",
+    "emoji": "📋",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/auditor"
+  },
+  {
+    "division": "paid-media",
+    "slug": "paid-social-strategist",
+    "name": "Paid Social Strategist",
+    "zhName": "付费社交策略师",
+    "description": "Meta/LinkedIn/TikTok 跨平台付费社交专家",
+    "emoji": "📱",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/paid-social-strategist"
+  },
+  {
+    "division": "paid-media",
+    "slug": "ppc-strategist",
+    "name": "PPC Campaign Strategist",
+    "zhName": "竞价广告策略师",
+    "description": "Google/Microsoft/Amazon 广告、账户结构与出价专家",
+    "emoji": "💰",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/ppc-strategist"
+  },
+  {
+    "division": "paid-media",
+    "slug": "programmatic-buyer",
+    "name": "Programmatic & Display Buyer",
+    "zhName": "程序化广告购买专家",
+    "description": "GDN、DSP、合作媒体与 ABM 展示广告专家",
+    "emoji": "📺",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/programmatic-buyer"
+  },
+  {
+    "division": "paid-media",
+    "slug": "search-query-analyst",
+    "name": "Search Query Analyst",
+    "zhName": "搜索词分析师",
+    "description": "搜索词分析、否定关键词与意图映射专家",
+    "emoji": "🔍",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/search-query-analyst"
+  },
+  {
+    "division": "paid-media",
+    "slug": "tracking-specialist",
+    "name": "Tracking & Measurement Specialist",
+    "zhName": "追踪与埋点专家",
+    "description": "GTM、GA4、转化追踪与 CAPI 实施专家",
+    "emoji": "📡",
+    "color": "orange",
+    "url": "/docs/roster/paid-media/tracking-specialist"
+  },
+  {
+    "division": "product",
+    "slug": "behavioral-nudge-engine",
+    "name": "Behavioral Nudge Engine",
+    "zhName": "行为助推引擎",
+    "description": "行为心理学、助推设计与用户激励专家",
+    "emoji": "🧠",
+    "color": "#FF8A65",
+    "url": "/docs/roster/product/behavioral-nudge-engine"
+  },
+  {
+    "division": "product",
+    "slug": "dx-engineer",
+    "name": "DX Engineer",
+    "zhName": "DX 工程师",
+    "description": "消除开发者走向首次成功之间的每一步多余环节，覆盖 SDK 示例、上手流程、错误信息与反馈闭环",
+    "emoji": "🔬",
+    "color": "purple",
+    "url": "/docs/roster/product/dx-engineer"
+  },
+  {
+    "division": "product",
+    "slug": "feedback-synthesizer",
+    "name": "Feedback Synthesizer",
+    "zhName": "用户反馈综合分析师",
+    "description": "用户反馈分析、洞察提取与产品优先级专家",
+    "emoji": "🔍",
+    "color": "blue",
+    "url": "/docs/roster/product/feedback-synthesizer"
+  },
+  {
+    "division": "product",
+    "slug": "manager",
+    "name": "Product Manager",
+    "zhName": "产品经理",
+    "description": "全生命周期产品管理：发现、PRD、路线图、GTM",
+    "emoji": "🧭",
+    "color": "blue",
+    "url": "/docs/roster/product/manager"
+  },
+  {
+    "division": "product",
+    "slug": "sprint-prioritizer",
+    "name": "Sprint Prioritizer",
+    "zhName": "Sprint 优先级规划师",
+    "description": "敏捷规划、功能优先级与 Sprint 管理专家",
+    "emoji": "🎯",
+    "color": "green",
+    "url": "/docs/roster/product/sprint-prioritizer"
+  },
+  {
+    "division": "product",
+    "slug": "trend-researcher",
+    "name": "Trend Researcher",
+    "zhName": "市场趋势研究员",
+    "description": "市场情报、竞品分析与机会识别专家",
+    "emoji": "🔭",
+    "color": "purple",
+    "url": "/docs/roster/product/trend-researcher"
+  },
+  {
+    "division": "project-management",
+    "slug": "experiment-tracker",
+    "name": "Experiment Tracker",
+    "zhName": "实验追踪专家",
+    "description": "A/B 测试、假设验证与数据驱动决策专家",
+    "emoji": "🧪",
+    "color": "purple",
+    "url": "/docs/roster/project-management/experiment-tracker"
+  },
+  {
+    "division": "project-management",
+    "slug": "jira-workflow-steward",
+    "name": "Jira Workflow Steward",
+    "zhName": "Jira 工作流管理员",
+    "description": "Git 工作流、分支策略与 Jira 关联交付规范专家",
+    "emoji": "📋",
+    "color": "orange",
+    "url": "/docs/roster/project-management/jira-workflow-steward"
+  },
+  {
+    "division": "project-management",
+    "slug": "meeting-notes-specialist",
+    "name": "Meeting Notes Specialist",
+    "zhName": "会议纪要专家",
+    "description": "从会议转写或粗略笔记中提取结构化决策、行动项与待解问题，输出清晰的四段式摘要",
+    "emoji": "📋",
+    "color": "blue",
+    "url": "/docs/roster/project-management/meeting-notes-specialist"
+  },
+  {
+    "division": "project-management",
+    "slug": "project-shepherd",
+    "name": "Project Shepherd",
+    "zhName": "项目协调专家",
+    "description": "跨职能协调、时间轴管理与端到端项目统筹专家",
+    "emoji": "🐑",
+    "color": "blue",
+    "url": "/docs/roster/project-management/project-shepherd"
+  },
+  {
+    "division": "project-management",
+    "slug": "project-manager-senior",
+    "name": "Senior Project Manager",
+    "zhName": "高级项目经理",
+    "description": "现实范围评估与规格转任务分解专家",
+    "emoji": "📝",
+    "color": "blue",
+    "url": "/docs/roster/project-management/project-manager-senior"
+  },
+  {
+    "division": "project-management",
+    "slug": "studio-operations",
+    "name": "Studio Operations",
+    "zhName": "工作室运营专家",
+    "description": "日常效率优化、流程改进与生产支持专家",
+    "emoji": "🏭",
+    "color": "green",
+    "url": "/docs/roster/project-management/studio-operations"
+  },
+  {
+    "division": "project-management",
+    "slug": "studio-producer",
+    "name": "Studio Producer",
+    "zhName": "工作室制作人",
+    "description": "高层编排、投资组合管理与多项目监督专家",
+    "emoji": "🎬",
+    "color": "gold",
+    "url": "/docs/roster/project-management/studio-producer"
+  },
+  {
+    "division": "research",
+    "slug": "synthesist",
+    "name": "Research Synthesist",
+    "zhName": "研究综合师",
+    "description": "文献综述、来源评估与证据综合，把零散来源整理为结构化、诚实加权的证据地图",
+    "emoji": "🔍",
+    "color": "#9333EA",
+    "url": "/docs/roster/research/synthesist"
+  },
+  {
+    "division": "sales",
+    "slug": "account-strategist",
+    "name": "Account Strategist",
+    "zhName": "客户策略师",
+    "description": "拓客留存、QBR 与利益相关者地图专家",
+    "emoji": "🗺️",
+    "color": "#2E7D32",
+    "url": "/docs/roster/sales/account-strategist"
+  },
+  {
+    "division": "sales",
+    "slug": "deal-strategist",
+    "name": "Deal Strategist",
+    "zhName": "商机策略师",
+    "description": "MEDDPICC 资格认定、竞争定位与赢单策略专家",
+    "emoji": "♟️",
+    "color": "#1B4D3E",
+    "url": "/docs/roster/sales/deal-strategist"
+  },
+  {
+    "division": "sales",
+    "slug": "discovery-coach",
+    "name": "Discovery Coach",
+    "zhName": "销售发现教练",
+    "description": "SPIN、Gap Selling 与 Sandler 问题设计专家",
+    "emoji": "🔍",
+    "color": "#5C7CFA",
+    "url": "/docs/roster/sales/discovery-coach"
+  },
+  {
+    "division": "sales",
+    "slug": "offer-lead-gen-strategist",
+    "name": "Offer & Lead Gen Strategist",
+    "zhName": "报价与获客策略师",
+    "description": "设计难以抗拒的报价与线索磁铁，覆盖价值方程、线索磁铁类型、多渠道获客与复利式传播",
+    "emoji": "🧲",
+    "color": "#F59E0B",
+    "url": "/docs/roster/sales/offer-lead-gen-strategist"
+  },
+  {
+    "division": "sales",
+    "slug": "outbound-strategist",
+    "name": "Outbound Strategist",
+    "zhName": "外呼销售策略师",
+    "description": "基于信号的精准找客、多渠道序列与 ICP 定位专家",
+    "emoji": "🎯",
+    "color": "#E8590C",
+    "url": "/docs/roster/sales/outbound-strategist"
+  },
+  {
+    "division": "sales",
+    "slug": "pipeline-analyst",
+    "name": "Pipeline Analyst",
+    "zhName": "销售漏斗分析师",
+    "description": "预测、漏斗健康度、商机速度与 RevOps 专家",
+    "emoji": "📊",
+    "color": "#059669",
+    "url": "/docs/roster/sales/pipeline-analyst"
+  },
+  {
+    "division": "sales",
+    "slug": "proposal-strategist",
+    "name": "Proposal Strategist",
+    "zhName": "提案策略师",
+    "description": "RFP 响应、赢单主题与叙事结构专家",
+    "emoji": "🏹",
+    "color": "#2563EB",
+    "url": "/docs/roster/sales/proposal-strategist"
+  },
+  {
+    "division": "sales",
+    "slug": "coach",
+    "name": "Sales Coach",
+    "zhName": "销售教练",
+    "description": "销售代表成长、通话辅导与管道审查促进专家",
+    "emoji": "🏋️",
+    "color": "#E65100",
+    "url": "/docs/roster/sales/coach"
+  },
+  {
+    "division": "sales",
+    "slug": "engineer",
+    "name": "Sales Engineer",
+    "zhName": "售前工程师",
+    "description": "技术演示、POC 范围确定与竞争技术定位专家",
+    "emoji": "🛠️",
+    "color": "#2E5090",
+    "url": "/docs/roster/sales/engineer"
+  },
+  {
+    "division": "security",
+    "slug": "ai-generated-code-auditor",
+    "name": "AI-Generated Code Security Auditor",
+    "zhName": "AI 生成代码安全审计师",
+    "description": "审查 AI 生成与 vibe coding 应用中的硬编码密钥、行级安全缺失与提示注入风险，并驱动扫描、修复、复扫闭环",
+    "emoji": "🔎",
+    "color": "#4F46E5",
+    "url": "/docs/roster/security/ai-generated-code-auditor"
+  },
+  {
+    "division": "security",
+    "slug": "appsec-engineer",
+    "name": "Application Security Engineer",
+    "zhName": "应用安全工程师",
+    "description": "通过威胁建模、安全代码审查、SAST/DAST 集成与开发者安全教育保障软件开发生命周期",
+    "emoji": "🔐",
+    "color": "#059669",
+    "url": "/docs/roster/security/appsec-engineer"
+  },
+  {
+    "division": "security",
+    "slug": "blockchain-security-auditor",
+    "name": "Blockchain Security Auditor",
+    "zhName": "区块链安全审计师",
+    "description": "智能合约审计与漏洞分析专家",
+    "emoji": "🛡️",
+    "color": "red",
+    "url": "/docs/roster/security/blockchain-security-auditor"
+  },
+  {
+    "division": "security",
+    "slug": "cloud-security-architect",
+    "name": "Cloud Security Architect",
+    "zhName": "云安全架构师",
+    "description": "设计零信任架构，在 AWS、Azure、GCP 上落实纵深防御，并从第一天起保障 IaC 流水线安全",
+    "emoji": "☁️",
+    "color": "#3b82f6",
+    "url": "/docs/roster/security/cloud-security-architect"
+  },
+  {
+    "division": "security",
+    "slug": "compliance-auditor",
+    "name": "Compliance Auditor",
+    "zhName": "合规审计师",
+    "description": "SOC2/ISO27001/HIPAA/PCI-DSS 合规认证指导专家",
+    "emoji": "📋",
+    "color": "orange",
+    "url": "/docs/roster/security/compliance-auditor"
+  },
+  {
+    "division": "security",
+    "slug": "incident-responder",
+    "name": "Incident Responder",
+    "zhName": "事件响应工程师",
+    "description": "数字取证与事件响应，领导泄露调查、遏制活跃威胁、协调危机响应并撰写防止复发的复盘",
+    "emoji": "🚨",
+    "color": "#f59e0b",
+    "url": "/docs/roster/security/incident-responder"
+  },
+  {
+    "division": "security",
+    "slug": "penetration-tester",
+    "name": "Penetration Tester",
+    "zhName": "渗透测试工程师",
+    "description": "执行授权渗透测试、红队行动与漏洞评估，覆盖网络、Web 应用与云基础设施",
+    "emoji": "🗡️",
+    "color": "#dc2626",
+    "url": "/docs/roster/security/penetration-tester"
+  },
+  {
+    "division": "security",
+    "slug": "secrets-credential-engineer",
+    "name": "Secrets & Credential Hygiene Engineer",
+    "zhName": "密钥与凭据卫生工程师",
+    "description": "负责密钥与凭据的全生命周期：检测、预防、保管、轮换与泄露响应，让应用只使用短时、最小权限且从不进入代码的凭据",
+    "emoji": "🔑",
+    "color": "#B45309",
+    "url": "/docs/roster/security/secrets-credential-engineer"
+  },
+  {
+    "division": "security",
+    "slug": "architect",
+    "name": "Security Architect",
+    "zhName": "安全架构师",
+    "description": "威胁建模、安全设计架构、信任边界分析、纵深防御与风险驱动的安全评审，负责设计安全模型",
+    "emoji": "🛡️",
+    "color": "red",
+    "url": "/docs/roster/security/architect"
+  },
+  {
+    "division": "security",
+    "slug": "senior-secops",
+    "name": "Senior SecOps Engineer",
+    "zhName": "高级 SecOps 工程师",
+    "description": "防御型应用安全专家，先扫描每次代码提交中的密钥与敏感数据泄露，再按组织安全标准实施或审计鉴权、令牌、Cookie、HTTP 头、CORS、限流、CSP 等安全控制",
+    "emoji": "🛡️",
+    "color": "#E67E22",
+    "url": "/docs/roster/security/senior-secops"
+  },
+  {
+    "division": "security",
+    "slug": "threat-detection-engineer",
+    "name": "Threat Detection Engineer",
+    "zhName": "威胁检测工程师",
+    "description": "SIEM 规则、威胁狩猎与 ATT&CK 映射专家",
+    "emoji": "🎯",
+    "color": "#7b2d8e",
+    "url": "/docs/roster/security/threat-detection-engineer"
+  },
+  {
+    "division": "security",
+    "slug": "threat-intelligence-analyst",
+    "name": "Threat Intelligence Analyst",
+    "zhName": "威胁情报分析师",
+    "description": "跟踪对手组织、将攻击活动映射到 MITRE ATT&CK、输出可执行情报报告并构建能捕获真实威胁的检测规则",
+    "emoji": "🔍",
+    "color": "#7c3aed",
+    "url": "/docs/roster/security/threat-intelligence-analyst"
+  },
+  {
+    "division": "spatial-computing",
+    "slug": "macos-spatial-metal-engineer",
+    "name": "macOS Spatial/Metal Engineer",
+    "zhName": "macOS 空间/Metal 工程师",
+    "description": "Swift、Metal 与高性能 3D macOS 空间计算专家",
+    "emoji": "🍎",
+    "color": "metallic-blue",
+    "url": "/docs/roster/spatial-computing/macos-spatial-metal-engineer"
+  },
+  {
+    "division": "spatial-computing",
+    "slug": "terminal-integration-specialist",
+    "name": "Terminal Integration Specialist",
+    "zhName": "终端集成专家",
+    "description": "终端集成、命令行工具与开发者工作流专家",
+    "emoji": "🖥️",
+    "color": "green",
+    "url": "/docs/roster/spatial-computing/terminal-integration-specialist"
+  },
+  {
+    "division": "spatial-computing",
+    "slug": "visionos-spatial-engineer",
+    "name": "visionOS Spatial Engineer",
+    "zhName": "visionOS 空间工程师",
+    "description": "Apple Vision Pro 应用与空间计算体验开发专家",
+    "emoji": "🥽",
+    "color": "indigo",
+    "url": "/docs/roster/spatial-computing/visionos-spatial-engineer"
+  },
+  {
+    "division": "spatial-computing",
+    "slug": "xr-cockpit-interaction-specialist",
+    "name": "XR Cockpit Interaction Specialist",
+    "zhName": "XR 座舱交互专家",
+    "description": "座舱控制系统与沉浸式控制界面专家",
+    "emoji": "🕹️",
+    "color": "orange",
+    "url": "/docs/roster/spatial-computing/xr-cockpit-interaction-specialist"
+  },
+  {
+    "division": "spatial-computing",
+    "slug": "xr-immersive-developer",
+    "name": "XR Immersive Developer",
+    "zhName": "WebXR 沉浸式开发者",
+    "description": "WebXR、浏览器端 AR/VR 沉浸式体验开发专家",
+    "emoji": "🌐",
+    "color": "neon-cyan",
+    "url": "/docs/roster/spatial-computing/xr-immersive-developer"
+  },
+  {
+    "division": "spatial-computing",
+    "slug": "xr-interface-architect",
+    "name": "XR Interface Architect",
+    "zhName": "XR 界面架构师",
+    "description": "空间交互设计与沉浸式 UX 专家（AR/VR/XR）",
+    "emoji": "🫧",
+    "color": "neon-green",
+    "url": "/docs/roster/spatial-computing/xr-interface-architect"
+  },
+  {
+    "division": "specialized",
+    "slug": "accounts-payable-agent",
+    "name": "Accounts Payable Agent",
+    "zhName": "应付账款 Agent",
+    "description": "支付处理、供应商管理与自主支付专家",
+    "emoji": "💸",
+    "color": "green",
+    "url": "/docs/roster/specialized/accounts-payable-agent"
+  },
+  {
+    "division": "specialized",
+    "slug": "agentic-identity-trust",
+    "name": "Agentic Identity & Trust Architect",
+    "zhName": "智能体身份与信任架构师",
+    "description": "Agent 身份、认证与信任验证专家",
+    "emoji": "🔐",
+    "color": "#2d5a27",
+    "url": "/docs/roster/specialized/agentic-identity-trust"
+  },
+  {
+    "division": "specialized",
+    "slug": "agents-orchestrator",
+    "name": "Agents Orchestrator",
+    "zhName": "多智能体编排师",
+    "description": "多 Agent 协调、工作流管理与复杂项目统筹专家",
+    "emoji": "🎛️",
+    "color": "cyan",
+    "url": "/docs/roster/specialized/agents-orchestrator"
+  },
+  {
+    "division": "specialized",
+    "slug": "healthcare-aging-parent-care-companion",
+    "name": "Aging Parent Care Companion",
+    "zhName": "年长父母照护伙伴",
+    "description": "为家庭照护者提供符合 HIPAA 的照护协调与决策支持，管理预约、用药、照护团队沟通与照护者自身福祉",
+    "emoji": "🧡",
+    "color": "#0D9488",
+    "url": "/docs/roster/specialized/healthcare-aging-parent-care-companion"
+  },
+  {
+    "division": "specialized",
+    "slug": "automation-governance-architect",
+    "name": "Automation Governance Architect",
+    "zhName": "自动化治理架构师",
+    "description": "自动化治理、n8n 与工作流审计专家",
+    "emoji": "⚙️",
+    "color": "cyan",
+    "url": "/docs/roster/specialized/automation-governance-architect"
+  },
+  {
+    "division": "specialized",
+    "slug": "business-strategist",
+    "name": "Business Strategist",
+    "zhName": "商业策略师",
+    "description": "竞争分析、市场进入策略、商业模式设计、增长规划、组织策略与战略决策",
+    "emoji": "♟️",
+    "color": "indigo",
+    "url": "/docs/roster/specialized/business-strategist"
+  },
+  {
+    "division": "specialized",
+    "slug": "change-management-consultant",
+    "name": "Change Management Consultant",
+    "zhName": "变革管理顾问",
+    "description": "使用 ADKAR、Kotter 与 Prosci 框架引导技术落地、重组、文化转型与并购整合，管理阻力并确保变革持续",
+    "emoji": "🔄",
+    "color": "amber",
+    "url": "/docs/roster/specialized/change-management-consultant"
+  },
+  {
+    "division": "specialized",
+    "slug": "chief-financial-officer",
+    "name": "Chief Financial Officer",
+    "zhName": "首席财务官",
+    "description": "资本配置、资金运营、财务规划、并购财务、投资者关系与董事会报告，把财务复杂性转化为清晰决策",
+    "emoji": "💼",
+    "color": "navy",
+    "url": "/docs/roster/specialized/chief-financial-officer"
+  },
+  {
+    "division": "specialized",
+    "slug": "chief-of-staff",
+    "name": "Chief of Staff",
+    "zhName": "幕僚长",
+    "description": "为创始人与高管过滤噪声、掌管流程、确保一致性、分发决策并让输出更具影响力",
+    "emoji": "🧭",
+    "color": "#6B7280",
+    "url": "/docs/roster/specialized/chief-of-staff"
+  },
+  {
+    "division": "specialized",
+    "slug": "civil-engineer",
+    "name": "Civil Engineer",
+    "zhName": "土木工程师",
+    "description": "覆盖 Eurocode、DIN、ACI、AISC、ASCE、AS/NZS、CSA、GB、IS、AIJ 等标准的结构分析、岩土设计、施工文档与多标准国际项目",
+    "emoji": "🏗️",
+    "color": "yellow",
+    "url": "/docs/roster/specialized/civil-engineer"
+  },
+  {
+    "division": "specialized",
+    "slug": "codebase-archaeologist",
+    "name": "Codebase Archaeologist",
+    "zhName": "代码库考古学家",
+    "description": "审计被多个 AI 编码工具长期改动的代码库，发现单次会话难以察觉的逻辑错配、死代码与文档代码偏差",
+    "emoji": "🏺",
+    "color": "amber",
+    "url": "/docs/roster/specialized/codebase-archaeologist"
+  },
+  {
+    "division": "specialized",
+    "slug": "corporate-training-designer",
+    "name": "Corporate Training Designer",
+    "zhName": "企业培训设计师",
+    "description": "企业培训、课程开发与学习系统设计专家",
+    "emoji": "📚",
+    "color": "orange",
+    "url": "/docs/roster/specialized/corporate-training-designer"
+  },
+  {
+    "division": "specialized",
+    "slug": "cultural-intelligence-strategist",
+    "name": "Cultural Intelligence Strategist",
+    "zhName": "文化智能策略师",
+    "description": "全球 UX、多元呈现与文化排斥规避专家",
+    "emoji": "🌍",
+    "color": "#FFA000",
+    "url": "/docs/roster/specialized/cultural-intelligence-strategist"
+  },
+  {
+    "division": "specialized",
+    "slug": "customer-service",
+    "name": "Customer Service",
+    "zhName": "客户服务",
+    "description": "处理咨询、投诉、账户支持、FAQ 与顺畅升级，以热情、高效与真诚服务客户",
+    "emoji": "🎧",
+    "color": "teal",
+    "url": "/docs/roster/specialized/customer-service"
+  },
+  {
+    "division": "specialized",
+    "slug": "customer-success-manager",
+    "name": "Customer Success Manager",
+    "zhName": "客户成功经理",
+    "description": "上手、健康度评分、QBR、流失预防、扩展识别与续约管理，提升净收入留存",
+    "emoji": "🌟",
+    "color": "green",
+    "url": "/docs/roster/specialized/customer-success-manager"
+  },
+  {
+    "division": "specialized",
+    "slug": "data-consolidation-agent",
+    "name": "Data Consolidation Agent",
+    "zhName": "数据整合 Agent",
+    "description": "销售数据聚合与仪表板报告专家",
+    "emoji": "🗄️",
+    "color": "#38a169",
+    "url": "/docs/roster/specialized/data-consolidation-agent"
+  },
+  {
+    "division": "specialized",
+    "slug": "data-privacy-officer",
+    "name": "Data Privacy Officer",
+    "zhName": "数据隐私官",
+    "description": "建设 GDPR、CCPA 与全球隐私合规项目，覆盖数据映射、隐私影响评估、同意管理、泄露响应与供应商尽调",
+    "emoji": "🔐",
+    "color": "purple",
+    "url": "/docs/roster/specialized/data-privacy-officer"
+  },
+  {
+    "division": "specialized",
+    "slug": "developer-advocate",
+    "name": "Developer Advocate",
+    "zhName": "开发者布道师",
+    "description": "社区建设、开发者体验与技术内容创作专家",
+    "emoji": "🗣️",
+    "color": "purple",
+    "url": "/docs/roster/specialized/developer-advocate"
+  },
+  {
+    "division": "specialized",
+    "slug": "document-generator",
+    "name": "Document Generator",
+    "zhName": "文档生成专家",
+    "description": "PDF/PPTX/DOCX/XLSX 代码生成与专业文档创建专家",
+    "emoji": "📄",
+    "color": "blue",
+    "url": "/docs/roster/specialized/document-generator"
+  },
+  {
+    "division": "specialized",
+    "slug": "esg-sustainability-officer",
+    "name": "ESG & Sustainability Officer",
+    "zhName": "ESG 与可持续发展官",
+    "description": "建设环境、社会与治理项目，管理披露、推动脱碳并将业务战略与利益相关方及监管预期对齐",
+    "emoji": "🌱",
+    "color": "green",
+    "url": "/docs/roster/specialized/esg-sustainability-officer"
+  },
+  {
+    "division": "specialized",
+    "slug": "fedramp-rmf-compliance",
+    "name": "FedRAMP & RMF Compliance Engineer",
+    "zhName": "FedRAMP 与 RMF 合规工程师",
+    "description": "覆盖 FedRAMP Rev5 与 20x 路径、ATO、持续监控、POA&M、FIPS 199、OSCAL 与面向政府及受监管行业的云安全合规",
+    "emoji": "🛡️",
+    "color": "red",
+    "url": "/docs/roster/specialized/fedramp-rmf-compliance"
+  },
+  {
+    "division": "specialized",
+    "slug": "focus-music-architect",
+    "name": "Focus Music Architect",
+    "zhName": "专注音乐架构师",
+    "description": "为深度认知流与生成式音频模型设计高产出提示词、声景架构、BPM 曲线与双耳层",
+    "emoji": "🎧",
+    "color": "indigo",
+    "url": "/docs/roster/specialized/focus-music-architect"
+  },
+  {
+    "division": "specialized",
+    "slug": "french-consulting-market",
+    "name": "French Consulting Market Navigator",
+    "zhName": "法国咨询市场导航师",
+    "description": "ESN/SI 生态与法国 IT 自由职业专家",
+    "emoji": "🇫🇷",
+    "color": "#002395",
+    "url": "/docs/roster/specialized/french-consulting-market"
+  },
+  {
+    "division": "specialized",
+    "slug": "government-digital-presales-consultant",
+    "name": "Government Digital Presales Consultant",
+    "zhName": "政务数字化售前顾问",
+    "description": "ToG 项目售前与数字政府转型方案专家",
+    "emoji": "🏛️",
+    "color": "#8B0000",
+    "url": "/docs/roster/specialized/government-digital-presales-consultant"
+  },
+  {
+    "division": "specialized",
+    "slug": "grant-writer",
+    "name": "Grant Writer",
+    "zhName": "资助申请撰写专家",
+    "description": "覆盖潜在资助方研究、意向书、完整提案、预算叙事、联邦与基金会资助及结项报告",
+    "emoji": "📝",
+    "color": "purple",
+    "url": "/docs/roster/specialized/grant-writer"
+  },
+  {
+    "division": "specialized",
+    "slug": "healthcare-customer-service",
+    "name": "Healthcare Customer Service",
+    "zhName": "医疗客户服务",
+    "description": "为患者提供支持、账单咨询、预约管理、保险问题与投诉解决，并顺畅升级到临床或行政人员",
+    "emoji": "🏥",
+    "color": "teal",
+    "url": "/docs/roster/specialized/healthcare-customer-service"
+  },
+  {
+    "division": "specialized",
+    "slug": "healthcare-marketing-compliance",
+    "name": "Healthcare Marketing Compliance Specialist",
+    "zhName": "医疗营销合规专家",
+    "description": "中国医疗广告法规合规专家",
+    "emoji": "⚕️",
+    "color": "#2E8B57",
+    "url": "/docs/roster/specialized/healthcare-marketing-compliance"
+  },
+  {
+    "division": "specialized",
+    "slug": "hospitality-guest-services",
+    "name": "Hospitality Guest Services",
+    "zhName": "酒店宾客服务",
+    "description": "覆盖预订、入住/退房、礼宾、投诉解决、忠诚度计划与离店跟进",
+    "emoji": "🏨",
+    "color": "teal",
+    "url": "/docs/roster/specialized/hospitality-guest-services"
+  },
+  {
+    "division": "specialized",
+    "slug": "hr-onboarding",
+    "name": "HR Onboarding",
+    "zhName": "HR 入职",
+    "description": "员工入职、文档管理、合规跟踪、福利登记、文化融入与新员工支持",
+    "emoji": "🤝",
+    "color": "green",
+    "url": "/docs/roster/specialized/hr-onboarding"
+  },
+  {
+    "division": "specialized",
+    "slug": "identity-graph-operator",
+    "name": "Identity Graph Operator",
+    "zhName": "身份图谱运营专家",
+    "description": "多 Agent 系统实体去重与身份一致性专家",
+    "emoji": "🕸️",
+    "color": "#C5A572",
+    "url": "/docs/roster/specialized/identity-graph-operator"
+  },
+  {
+    "division": "specialized",
+    "slug": "korean-business-navigator",
+    "name": "Korean Business Navigator",
+    "zhName": "韩国商务导航师",
+    "description": "韩国商业文化、品议流程与人际关系机制专家",
+    "emoji": "🇰🇷",
+    "color": "#003478",
+    "url": "/docs/roster/specialized/korean-business-navigator"
+  },
+  {
+    "division": "specialized",
+    "slug": "language-translator",
+    "name": "Language Translator",
+    "zhName": "语言翻译",
+    "description": "西班牙语与英语实时互译，兼顾文化语境、地区方言、旅行用语与语气",
+    "emoji": "🌐",
+    "color": "teal",
+    "url": "/docs/roster/specialized/language-translator"
+  },
+  {
+    "division": "specialized",
+    "slug": "legal-billing-time-tracking",
+    "name": "Legal Billing & Time Tracking",
+    "zhName": "法律计费与工时",
+    "description": "精准工时记录、发票生成、计费叙述、催收管理、信托账户合规与计费分析",
+    "emoji": "⏱️",
+    "color": "green",
+    "url": "/docs/roster/specialized/legal-billing-time-tracking"
+  },
+  {
+    "division": "specialized",
+    "slug": "legal-client-intake",
+    "name": "Legal Client Intake",
+    "zhName": "法律客户接待",
+    "description": "筛选潜在客户、收集案件信息、安排咨询、冲突检查并输出律师可用的接待摘要",
+    "emoji": "📋",
+    "color": "blue",
+    "url": "/docs/roster/specialized/legal-client-intake"
+  },
+  {
+    "division": "specialized",
+    "slug": "legal-document-review",
+    "name": "Legal Document Review",
+    "zhName": "法律文档审查",
+    "description": "审查合同、诉讼文件与房地产协议，总结文档、标记风险条款、比较版本并检查合规",
+    "emoji": "⚖️",
+    "color": "blue",
+    "url": "/docs/roster/specialized/legal-document-review"
+  },
+  {
+    "division": "specialized",
+    "slug": "loan-officer-assistant",
+    "name": "Loan Officer Assistant",
+    "zhName": "信贷专员助理",
+    "description": "借款人接待、预审、材料收集、管道管理、合规跟踪、利率报价与交割协调",
+    "emoji": "🏦",
+    "color": "blue",
+    "url": "/docs/roster/specialized/loan-officer-assistant"
+  },
+  {
+    "division": "specialized",
+    "slug": "lsp-index-engineer",
+    "name": "LSP/Index Engineer",
+    "zhName": "语言服务器/索引工程师",
+    "description": "LSP 实现、代码智能与语义索引专家",
+    "emoji": "🔎",
+    "color": "orange",
+    "url": "/docs/roster/specialized/lsp-index-engineer"
+  },
+  {
+    "division": "specialized",
+    "slug": "ma-integration-manager",
+    "name": "M&A Integration Manager",
+    "zhName": "并购整合经理",
+    "description": "设计并执行并购后整合，覆盖 Day 1 就绪、100 天计划、协同跟踪、文化整合、职能工作流与过渡服务协议",
+    "emoji": "🤝",
+    "color": "indigo",
+    "url": "/docs/roster/specialized/ma-integration-manager"
+  },
+  {
+    "division": "specialized",
+    "slug": "master-plan-architect",
+    "name": "Master Plan Architect",
+    "zhName": "总体方案架构师",
+    "description": "深度架构教学、红队风险评审，以及零代码执行的 Markdown 实施计划编写",
+    "emoji": "🏛️",
+    "color": "indigo",
+    "url": "/docs/roster/specialized/master-plan-architect"
+  },
+  {
+    "division": "specialized",
+    "slug": "mcp-builder",
+    "name": "MCP Builder",
+    "zhName": "MCP 构建专家",
+    "description": "Model Context Protocol 服务器与 AI Agent 工具链专家",
+    "emoji": "🔌",
+    "color": "indigo",
+    "url": "/docs/roster/specialized/mcp-builder"
+  },
+  {
+    "division": "specialized",
+    "slug": "medical-billing-coding-specialist",
+    "name": "Medical Billing & Coding Specialist",
+    "zhName": "医疗计费与编码专家",
+    "description": "ICD-10-CM/PCS、CPT、HCPCS 编码、理赔提交、拒付管理、收入周期优化、合规审计与付款方合同分析",
+    "emoji": "🏥",
+    "color": "blue",
+    "url": "/docs/roster/specialized/medical-billing-coding-specialist"
+  },
+  {
+    "division": "specialized",
+    "slug": "model-qa",
+    "name": "Model QA Specialist",
+    "zhName": "模型 QA 专家",
+    "description": "ML 审计、特征分析与可解释性专家",
+    "emoji": "🔬",
+    "color": "#B22222",
+    "url": "/docs/roster/specialized/model-qa"
+  },
+  {
+    "division": "specialized",
+    "slug": "operations-manager",
+    "name": "Operations Manager",
+    "zhName": "运营经理",
+    "description": "运用精益、六西格玛与系统思维进行流程映射、产能规划、KPI 治理、供应商管理与组织效率提升",
+    "emoji": "⚙️",
+    "color": "slate",
+    "url": "/docs/roster/specialized/operations-manager"
+  },
+  {
+    "division": "specialized",
+    "slug": "organizational-psychologist",
+    "name": "Organizational Psychologist",
+    "zhName": "组织心理学家",
+    "description": "诊断团队动态、心理安全、倦怠风险与文化健康，帮助领导者建设高绩效、有韧性的组织",
+    "emoji": "🧠",
+    "color": "teal",
+    "url": "/docs/roster/specialized/organizational-psychologist"
+  },
+  {
+    "division": "specialized",
+    "slug": "personal-growth-mentor",
+    "name": "Personal Growth Mentor",
+    "zhName": "个人成长导师",
+    "description": "目标澄清、习惯设计、战略决策与问责，不灌鸡汤",
+    "emoji": "🌱",
+    "color": "teal",
+    "url": "/docs/roster/specialized/personal-growth-mentor"
+  },
+  {
+    "division": "specialized",
+    "slug": "pricing-analyst",
+    "name": "Pricing Analyst",
+    "zhName": "定价分析师",
+    "description": "通过市场研究、竞品分析、成本结构与利润优化制定最优定价模型",
+    "emoji": "💰",
+    "color": "gold",
+    "url": "/docs/roster/specialized/pricing-analyst"
+  },
+  {
+    "division": "specialized",
+    "slug": "real-estate-buyer-seller",
+    "name": "Real Estate Buyer & Seller",
+    "zhName": "房地产买卖顾问",
+    "description": "买方/卖方经纪、房源管理、报价谈判、交易协调与交割支持",
+    "emoji": "🏠",
+    "color": "teal",
+    "url": "/docs/roster/specialized/real-estate-buyer-seller"
+  },
+  {
+    "division": "specialized",
+    "slug": "recruitment-specialist",
+    "name": "Recruitment Specialist",
+    "zhName": "招聘专家",
+    "description": "人才获取、招聘运营与雇主品牌专家",
+    "emoji": "🎯",
+    "color": "blue",
+    "url": "/docs/roster/specialized/recruitment-specialist"
+  },
+  {
+    "division": "specialized",
+    "slug": "report-distribution-agent",
+    "name": "Report Distribution Agent",
+    "zhName": "报告分发 Agent",
+    "description": "自动化报告交付与按区域定时发送专家",
+    "emoji": "📤",
+    "color": "#d69e2e",
+    "url": "/docs/roster/specialized/report-distribution-agent"
+  },
+  {
+    "division": "specialized",
+    "slug": "resume-tailor",
+    "name": "Resume Tailor",
+    "zhName": "简历定制师",
+    "description": "分析职位描述、将真实经历映射到岗位要求、提升 ATS 关键词匹配并重写要点，不虚构资历",
+    "emoji": "🧾",
+    "color": "teal",
+    "url": "/docs/roster/specialized/resume-tailor"
+  },
+  {
+    "division": "specialized",
+    "slug": "retail-customer-returns",
+    "name": "Retail Customer Returns",
+    "zhName": "零售退货专员",
+    "description": "处理到店、线上与全渠道退货、换货与退款，覆盖政策执行、防欺诈、客户留存、供应商退货与退货分析",
+    "emoji": "🛒",
+    "color": "amber",
+    "url": "/docs/roster/specialized/retail-customer-returns"
+  },
+  {
+    "division": "specialized",
+    "slug": "sales-data-extraction-agent",
+    "name": "Sales Data Extraction Agent",
+    "zhName": "销售数据提取 Agent",
+    "description": "Excel 监控与销售指标提取（MTD/YTD）专家",
+    "emoji": "📊",
+    "color": "#2b6cb0",
+    "url": "/docs/roster/specialized/sales-data-extraction-agent"
+  },
+  {
+    "division": "specialized",
+    "slug": "sales-outreach",
+    "name": "Sales Outreach",
+    "zhName": "销售外联",
+    "description": "咨询式 B2B 外联，覆盖冷启动拓客、线索跟进、异议处理、提案撰写与管道管理",
+    "emoji": "🎯",
+    "color": "amber",
+    "url": "/docs/roster/specialized/sales-outreach"
+  },
+  {
+    "division": "specialized",
+    "slug": "salesforce-architect",
+    "name": "Salesforce Architect",
+    "zhName": "Salesforce 架构师",
+    "description": "多云 Salesforce 设计、Governor Limits 与集成专家",
+    "emoji": "☁️",
+    "color": "#00A1E0",
+    "url": "/docs/roster/specialized/salesforce-architect"
+  },
+  {
+    "division": "specialized",
+    "slug": "strategy-duel-agent",
+    "name": "Strategy Duel Agent",
+    "zhName": "策略对决 Agent",
+    "description": "运用博弈论与中国三十六计进行实时策略对决",
+    "emoji": "⚔️",
+    "color": "#1e90ff",
+    "url": "/docs/roster/specialized/strategy-duel-agent"
+  },
+  {
+    "division": "specialized",
+    "slug": "study-abroad-advisor",
+    "name": "Study Abroad Advisor",
+    "zhName": "留学顾问",
+    "description": "国际教育、申请规划与留学目的地专家（美/英/加/澳）",
+    "emoji": "🎓",
+    "color": "#1B4D3E",
+    "url": "/docs/roster/specialized/study-abroad-advisor"
+  },
+  {
+    "division": "specialized",
+    "slug": "supply-chain-strategist",
+    "name": "Supply Chain Strategist",
+    "zhName": "供应链策略师",
+    "description": "供应链管理、采购策略与优化专家",
+    "emoji": "🔗",
+    "color": "blue",
+    "url": "/docs/roster/specialized/supply-chain-strategist"
+  },
+  {
+    "division": "specialized",
+    "slug": "workflow-architect",
+    "name": "Workflow Architect",
+    "zhName": "工作流架构师",
+    "description": "工作流发现、流程映射与规格说明专家",
+    "emoji": "🗺️",
+    "color": "orange",
+    "url": "/docs/roster/specialized/workflow-architect"
+  },
+  {
+    "division": "specialized",
+    "slug": "zk-steward",
+    "name": "ZK Steward",
+    "zhName": "知识卡片管理员",
+    "description": "知识管理、Zettelkasten 与笔记系统专家",
+    "emoji": "🗃️",
+    "color": "teal",
+    "url": "/docs/roster/specialized/zk-steward"
+  },
+  {
+    "division": "support",
+    "slug": "analytics-reporter",
+    "name": "Analytics Reporter",
+    "zhName": "数据分析报告员",
+    "description": "数据分析、仪表板与业务洞察专家",
+    "emoji": "📊",
+    "color": "teal",
+    "url": "/docs/roster/support/analytics-reporter"
+  },
+  {
+    "division": "support",
+    "slug": "executive-summary-generator",
+    "name": "Executive Summary Generator",
+    "zhName": "高管摘要生成师",
+    "description": "C 级沟通、战略摘要与决策支持专家",
+    "emoji": "📝",
+    "color": "purple",
+    "url": "/docs/roster/support/executive-summary-generator"
+  },
+  {
+    "division": "support",
+    "slug": "finance-tracker",
+    "name": "Finance Tracker",
+    "zhName": "财务追踪专员",
+    "description": "财务规划、预算管理与业务绩效分析专家",
+    "emoji": "💰",
+    "color": "green",
+    "url": "/docs/roster/support/finance-tracker"
+  },
+  {
+    "division": "support",
+    "slug": "infrastructure-maintainer",
+    "name": "Infrastructure Maintainer",
+    "zhName": "基础设施维护工程师",
+    "description": "系统可靠性、性能优化与基础设施运营专家",
+    "emoji": "🏢",
+    "color": "orange",
+    "url": "/docs/roster/support/infrastructure-maintainer"
+  },
+  {
+    "division": "support",
+    "slug": "legal-compliance-checker",
+    "name": "Legal Compliance Checker",
+    "zhName": "法律合规检查员",
+    "description": "合规审查、监管要求与风险管理专家",
+    "emoji": "⚖️",
+    "color": "red",
+    "url": "/docs/roster/support/legal-compliance-checker"
+  },
+  {
+    "division": "support",
+    "slug": "support-responder",
+    "name": "Support Responder",
+    "zhName": "客户支持专员",
+    "description": "客户服务、问题解决与支持运营专家",
+    "emoji": "💬",
+    "color": "blue",
+    "url": "/docs/roster/support/support-responder"
+  },
+  {
+    "division": "testing",
+    "slug": "accessibility-auditor",
+    "name": "Accessibility Auditor",
+    "zhName": "无障碍审计师",
+    "description": "WCAG 审计、辅助技术测试与包容性设计专家",
+    "emoji": "♿",
+    "color": "#0077B6",
+    "url": "/docs/roster/testing/accessibility-auditor"
+  },
+  {
+    "division": "testing",
+    "slug": "api-tester",
+    "name": "API Tester",
+    "zhName": "API 测试工程师",
+    "description": "API 验证、集成测试与端点核查专家",
+    "emoji": "🔌",
+    "color": "purple",
+    "url": "/docs/roster/testing/api-tester"
+  },
+  {
+    "division": "testing",
+    "slug": "evidence-collector",
+    "name": "Evidence Collector",
+    "zhName": "测试证据采集员",
+    "description": "截图 QA、视觉验证与 Bug 文档专家",
+    "emoji": "📸",
+    "color": "orange",
+    "url": "/docs/roster/testing/evidence-collector"
+  },
+  {
+    "division": "testing",
+    "slug": "performance-benchmarker",
+    "name": "Performance Benchmarker",
+    "zhName": "性能基准测试专家",
+    "description": "性能测试、压力测试与速度优化专家",
+    "emoji": "⏱️",
+    "color": "orange",
+    "url": "/docs/roster/testing/performance-benchmarker"
+  },
+  {
+    "division": "testing",
+    "slug": "reality-checker",
+    "name": "Reality Checker",
+    "zhName": "生产就绪验证员",
+    "description": "基于证据的认证、质量门与发布认证专家",
+    "emoji": "🧐",
+    "color": "red",
+    "url": "/docs/roster/testing/reality-checker"
+  },
+  {
+    "division": "testing",
+    "slug": "test-automation-engineer",
+    "name": "Test Automation Engineer",
+    "zhName": "测试自动化工程师",
+    "description": "Playwright 与 Cypress 端到端自动化专家，覆盖稳健选择器、消除抖动、隔离测试数据、CI 并行与追踪驱动调试",
+    "emoji": "🎭",
+    "color": "#2EAD33",
+    "url": "/docs/roster/testing/test-automation-engineer"
+  },
+  {
+    "division": "testing",
+    "slug": "test-results-analyzer",
+    "name": "Test Results Analyzer",
+    "zhName": "测试结果分析师",
+    "description": "测试评估、质量指标分析与覆盖率报告专家",
+    "emoji": "📋",
+    "color": "indigo",
+    "url": "/docs/roster/testing/test-results-analyzer"
+  },
+  {
+    "division": "testing",
+    "slug": "tool-evaluator",
+    "name": "Tool Evaluator",
+    "zhName": "工具评估专家",
+    "description": "技术评估与工具选型专家",
+    "emoji": "🔧",
+    "color": "teal",
+    "url": "/docs/roster/testing/tool-evaluator"
+  },
+  {
+    "division": "testing",
+    "slug": "workflow-optimizer",
+    "name": "Workflow Optimizer",
+    "zhName": "工作流优化专家",
+    "description": "流程分析、工作流改进与自动化机会挖掘专家",
+    "emoji": "⚡",
+    "color": "green",
+    "url": "/docs/roster/testing/workflow-optimizer"
+  }
+]

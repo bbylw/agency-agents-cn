@@ -1,0 +1,41 @@
+---
+title: 参与贡献
+description: 为上游项目贡献 Agent，或在本地维护本站文档。
+---
+
+The Agency 的 Agent 内容来自上游项目 [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)。欢迎提交新的 Agent、改进现有 Agent，或补充使用案例。
+
+## 贡献 Agent
+
+1. 在对应部门目录下新建 Markdown 文件，并填写 `name`、`description`、`emoji`、`vibe` 等 frontmatter 字段。
+2. 说明 Agent 的身份、核心使命、工作流程与交付标准。
+3. 提交 Pull Request，并附上使用场景或示例。
+
+详细的格式要求与审核标准见上游仓库的 [CONTRIBUTING.md](https://github.com/msitarzewski/agency-agents/blob/main/CONTRIBUTING.md)。
+
+## 本地开发本站
+
+本站使用 Fumadocs 与 Next.js 构建，包管理器为 pnpm。
+
+```bash
+pnpm install
+pnpm dev
+```
+
+打开 `http://localhost:3000` 预览站点。
+
+## 同步上游内容
+
+将上游仓库克隆到本地后，运行同步脚本即可重新生成名册页面：
+
+```bash
+node scripts/sync-upstream.mjs ../upstream-agency-agents
+```
+
+脚本会读取上游的 `divisions.json`、Agent frontmatter 与中文名称映射，更新 `content/docs/roster/` 与 `data/agents.json`。生成结果会随仓库提交，因此构建站点时不需要上游仓库。
+
+## 文案约定
+
+- 统一使用英文单词 **Agent**，不写作其他译法。
+- 链接文案保持简洁，不使用箭头符号。
+- 部门名称与导航文案使用中文，Agent 名称使用中文译名并保留英文原名。

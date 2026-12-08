@@ -1,0 +1,29 @@
+{
+  "title": "游戏开发",
+  "icon": "Gamepad2",
+  "pages": [
+    "index",
+    "blender-addon-engineer",
+    "economy-designer",
+    "game-audio-engineer",
+    "game-designer",
+    "godot-gameplay-scripter",
+    "godot-multiplayer-engineer",
+    "godot-shader-developer",
+    "level-designer",
+    "narrative-designer",
+    "roblox-avatar-creator",
+    "roblox-experience-designer",
+    "roblox-systems-scripter",
+    "technical-artist",
+    "unity-architect",
+    "unity-editor-tool-developer",
+    "unity-multiplayer-engineer",
+    "unity-shader-graph-artist",
+    "unreal-multiplayer-architect",
+    "unreal-systems-engineer",
+    "unreal-technical-artist",
+    "unreal-world-builder"
+  ],
+  "defaultOpen": false
+}

@@ -1,0 +1,13 @@
+{
+  "title": "财务",
+  "icon": "DollarSign",
+  "pages": [
+    "index",
+    "bookkeeper-controller",
+    "financial-analyst",
+    "fpa-analyst",
+    "investment-researcher",
+    "tax-strategist"
+  ],
+  "defaultOpen": false
+}

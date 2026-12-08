@@ -1,0 +1,9 @@
+{
+  "title": "研究",
+  "icon": "Search",
+  "pages": [
+    "index",
+    "synthesist"
+  ],
+  "defaultOpen": false
+}

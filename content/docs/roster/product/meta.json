@@ -1,0 +1,14 @@
+{
+  "title": "产品",
+  "icon": "Box",
+  "pages": [
+    "index",
+    "behavioral-nudge-engine",
+    "dx-engineer",
+    "feedback-synthesizer",
+    "manager",
+    "sprint-prioritizer",
+    "trend-researcher"
+  ],
+  "defaultOpen": false
+}

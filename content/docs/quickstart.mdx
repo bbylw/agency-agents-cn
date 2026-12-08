@@ -1,0 +1,63 @@
+---
+title: 快速开始
+description: 通过桌面应用、安装脚本或手动复制，把 Agent 接入你的工作流。
+---
+
+The Agency 支持多种使用方式。你可以选择桌面应用、命令行脚本，或者直接把 Agent 文件复制到目标目录。
+
+## 方式一：桌面应用
+
+[Agency Agents](https://agencyagents.app) 是面向 macOS、Linux 与 Windows 的桌面应用，可以浏览完整名册并把 Agent 安装到 Claude Code、Cursor、Codex、Gemini、Osaurus 等工具中，安装后自动保持更新。
+
+在 macOS 上可以通过 Homebrew 安装：
+
+```bash
+brew install --cask msitarzewski/agency-agents/agency-agents
+```
+
+其他平台请[下载最新版本](https://github.com/msitarzewski/agency-agents-app/releases/latest)。
+
+## 方式二：使用安装脚本
+
+先克隆上游仓库：
+
+```bash
+git clone https://github.com/msitarzewski/agency-agents.git
+cd agency-agents
+```
+
+安装到 Claude Code：
+
+```bash
+./scripts/install.sh --tool claude-code
+```
+
+脚本会自动检测已安装的工具。你也可以直接指定目标工具：
+
+```bash
+./scripts/install.sh --tool cursor
+./scripts/install.sh --tool codex
+./scripts/install.sh --tool gemini-cli
+```
+
+完整工具列表见[工具集成](/docs/integrations)。
+
+## 方式三：手动复制
+
+如果只需要某个部门的 Agent，可以直接复制对应的 Markdown 文件：
+
+```bash
+cp engineering/*.md ~/.claude/agents/
+```
+
+然后在 Claude Code 会话中激活任意 Agent：
+
+```text
+Hey Claude, activate Frontend Developer mode and help me build a React component
+```
+
+## 验证安装
+
+安装完成后，在目标工具中查看对应的 Agent 目录。例如 Claude Code 的默认目录是 `~/.claude/agents/`，Cursor 的项目规则目录是 `.cursor/rules/`。
+
+不同工具的目录与文件格式由转换脚本处理，具体说明见[工具集成](/docs/integrations)。

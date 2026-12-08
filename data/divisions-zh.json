@@ -1,0 +1,74 @@
+{
+  "academic": {
+    "label": "学术研究",
+    "description": "人类学、地理学、历史学、叙事学、心理学与统计学的研究方法专家，为复杂问题提供严谨的证据与框架。"
+  },
+  "design": {
+    "label": "设计",
+    "description": "品牌、UI/UX、视觉叙事与包容性设计，覆盖从用户研究到像素级交付的完整设计流程。"
+  },
+  "engineering": {
+    "label": "工程",
+    "description": "从前后端、AI、DevOps 到数据库、安全与平台工程的完整工程团队，按需调用不同专长。"
+  },
+  "finance": {
+    "label": "财务",
+    "description": "记账与财务控制、财务分析、FP&A、投资研究与税务策略，支撑经营决策与合规。"
+  },
+  "game-development": {
+    "label": "游戏开发",
+    "description": "覆盖 Blender、Godot、Roblox、Unity 与 Unreal 的游戏设计、程序、美术、音频与经济系统专家。"
+  },
+  "gis": {
+    "label": "地理信息",
+    "description": "地图制图、空间数据工程、BIM/GIS、GeoAI 与 Web GIS，构建从数据到可视化的地理空间能力。"
+  },
+  "healthcare": {
+    "label": "医疗健康",
+    "description": "临床证据、医疗创新与主权卫生系统，帮助团队在合规与可信度之上推进产品。"
+  },
+  "marketing": {
+    "label": "营销",
+    "description": "内容、增长、社群、邮件、播客、SEO 与跨平台发布，覆盖从获客到留存的营销全链路。"
+  },
+  "paid-media": {
+    "label": "付费媒体",
+    "description": "付费投放、广告创意、程序化购买与效果衡量，用数据驱动每一份预算。"
+  },
+  "product": {
+    "label": "产品",
+    "description": "产品管理、用户反馈、行为助推、趋势研究与开发者体验，帮助团队找到并交付正确的产品。"
+  },
+  "project-management": {
+    "label": "项目管理",
+    "description": "项目交付、实验跟踪、Jira 工作流、会议纪要与工作室运营，让复杂协作保持节奏。"
+  },
+  "research": {
+    "label": "研究",
+    "description": "文献综述、来源评估与证据综合，把零散资料整理成结构化、可追溯的判断依据。"
+  },
+  "sales": {
+    "label": "销售",
+    "description": "外呼、报价、线索获取、销售工程与管道分析，覆盖从拓客到成交的关键环节。"
+  },
+  "security": {
+    "label": "安全",
+    "description": "安全架构、应用安全、云安全、合规、渗透测试与事件响应，构建纵深防御。"
+  },
+  "spatial-computing": {
+    "label": "空间计算",
+    "description": "visionOS、XR 交互、沉浸式体验与空间界面，探索下一代计算平台。"
+  },
+  "specialized": {
+    "label": "专业",
+    "description": "商业、法律、医疗、房地产、HR、运营等跨行业专家，补足团队的专业能力缺口。"
+  },
+  "support": {
+    "label": "支持",
+    "description": "客户支持、财务跟踪、基础设施维护与合规检查，保障业务稳定运行。"
+  },
+  "testing": {
+    "label": "测试",
+    "description": "测试自动化、API 测试、性能基准、可访问性审计与质量验证，守住发布质量。"
+  }
+}

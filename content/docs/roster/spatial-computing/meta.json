@@ -1,0 +1,14 @@
+{
+  "title": "空间计算",
+  "icon": "Boxes",
+  "pages": [
+    "index",
+    "macos-spatial-metal-engineer",
+    "terminal-integration-specialist",
+    "visionos-spatial-engineer",
+    "xr-cockpit-interaction-specialist",
+    "xr-immersive-developer",
+    "xr-interface-architect"
+  ],
+  "defaultOpen": false
+}

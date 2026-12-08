@@ -1,0 +1,15 @@
+{
+  "title": "付费媒体",
+  "icon": "Target",
+  "pages": [
+    "index",
+    "creative-strategist",
+    "auditor",
+    "paid-social-strategist",
+    "ppc-strategist",
+    "programmatic-buyer",
+    "search-query-analyst",
+    "tracking-specialist"
+  ],
+  "defaultOpen": false
+}

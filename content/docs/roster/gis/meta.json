@@ -1,0 +1,21 @@
+{
+  "title": "地理信息",
+  "icon": "Map",
+  "pages": [
+    "index",
+    "3d-scene-developer",
+    "bim-specialist",
+    "cartography-designer",
+    "drone-reality-mapping",
+    "geoai-ml-engineer",
+    "geoprocessing-specialist",
+    "analyst",
+    "qa-engineer",
+    "solution-engineer",
+    "spatial-data-engineer",
+    "spatial-data-scientist",
+    "technical-consultant",
+    "web-gis-developer"
+  ],
+  "defaultOpen": false
+}
