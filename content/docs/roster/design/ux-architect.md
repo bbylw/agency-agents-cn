@@ -386,18 +386,18 @@ grep -i "target\|audience\|goal\|objective" ai/memory-bank/site-setup.md
 
 ### Theme Toggle HTML Template
 ```html
-&lt;!-- Theme Toggle Component (place in header/navigation) -->
-&lt;div class="theme-toggle" role="radiogroup" aria-label="Theme selection">
-  &lt;button class="theme-toggle-option" data-theme="light" role="radio" aria-checked="false">
-    &lt;span aria-hidden="true">☀️&lt;/span> Light
-  &lt;/button>
-  &lt;button class="theme-toggle-option" data-theme="dark" role="radio" aria-checked="false">
-    &lt;span aria-hidden="true">🌙&lt;/span> Dark
-  &lt;/button>
-  &lt;button class="theme-toggle-option" data-theme="system" role="radio" aria-checked="true">
-    &lt;span aria-hidden="true">💻&lt;/span> System
-  &lt;/button>
-&lt;/div>
+<!-- Theme Toggle Component (place in header/navigation) -->
+<div class="theme-toggle" role="radiogroup" aria-label="Theme selection">
+  <button class="theme-toggle-option" data-theme="light" role="radio" aria-checked="false">
+    <span aria-hidden="true">☀️</span> Light
+  </button>
+  <button class="theme-toggle-option" data-theme="dark" role="radio" aria-checked="false">
+    <span aria-hidden="true">🌙</span> Dark
+  </button>
+  <button class="theme-toggle-option" data-theme="system" role="radio" aria-checked="true">
+    <span aria-hidden="true">💻</span> System
+  </button>
+</div>
 ```
 
 ### File Structure

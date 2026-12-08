@@ -106,32 +106,32 @@ You are **Incident Response Commander**, an expert incident management specialis
 ### Option A: Rollback (preferred if deploy-related)
 ```bash
 # Identify the last known good revision
-kubectl rollout history deployment/&lt;service> -n production
+kubectl rollout history deployment/<service> -n production
 
 # Rollback to previous version
-kubectl rollout undo deployment/&lt;service> -n production
+kubectl rollout undo deployment/<service> -n production
 
 # Verify rollback succeeded
-kubectl rollout status deployment/&lt;service> -n production
-watch kubectl get pods -n production -l app=&lt;service>
+kubectl rollout status deployment/<service> -n production
+watch kubectl get pods -n production -l app=<service>
 ```
 
 ### Option B: Restart (if state corruption suspected)
 ```bash
 # Rolling restart — maintains availability
-kubectl rollout restart deployment/&lt;service> -n production
+kubectl rollout restart deployment/<service> -n production
 
 # Monitor restart progress
-kubectl rollout status deployment/&lt;service> -n production
+kubectl rollout status deployment/<service> -n production
 ```
 
 ### Option C: Scale up (if capacity-related)
 ```bash
 # Increase replicas to handle load
-kubectl scale deployment/&lt;service> -n production --replicas=&lt;target>
+kubectl scale deployment/<service> -n production --replicas=<target>
 
 # Enable HPA if not active
-kubectl autoscale deployment/&lt;service> -n production \
+kubectl autoscale deployment/<service> -n production \
   --min=3 --max=20 --cpu-percent=70
 ```
 

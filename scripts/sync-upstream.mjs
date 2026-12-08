@@ -60,15 +60,49 @@ function walkAgents(dir, out = []) {
 
 /** Escape characters that MDX would parse as JSX or expressions, outside code. */
 function escapeMdx(text) {
-  let inFence = false;
+  let fenceChar = '';
+  let fenceLength = 0;
+  let inIndentedCode = false;
+  let previousBlank = true;
+
   return text
     .split('\n')
     .map((line) => {
-      if (/^\s*(```|~~~)/.test(line)) {
-        inFence = !inFence;
+      const fence = line.match(/^\s*(`{3,}|~{3,})(.*)$/);
+      const blank = line.trim() === '';
+      const indented = /^(\t| {4})/.test(line);
+
+      if (fenceChar) {
+        if (
+          fence &&
+          fence[1][0] === fenceChar &&
+          fence[1].length >= fenceLength &&
+          fence[2].trim() === ''
+        ) {
+          fenceChar = '';
+          fenceLength = 0;
+        }
+        previousBlank = false;
         return line;
       }
-      if (inFence || line.startsWith('\t')) return line;
+      if (fence) {
+        fenceChar = fence[1][0];
+        fenceLength = fence[1].length;
+        inIndentedCode = false;
+        previousBlank = false;
+        return line;
+      }
+
+      // CommonMark indented code block: four spaces after a blank line.
+      if (indented && (inIndentedCode || previousBlank)) {
+        inIndentedCode = true;
+        previousBlank = false;
+        return line;
+      }
+
+      if (!indented) inIndentedCode = false;
+      previousBlank = blank;
+
       return line
         .replace(/</g, '&lt;')
         .replace(/\{/g, '&#123;')

@@ -320,24 +320,24 @@ Every workflow spec follows this structure:
 **Endpoint**: `POST /path`
 **Payload**:
 ```json
-&#123;
+{
   "field": "type — description"
-&#125;
+}
 ```
 **Success response**:
 ```json
-&#123;
+{
   "field": "type"
-&#125;
+}
 ```
 **Failure response**:
 ```json
-&#123;
+{
   "ok": false,
   "error": "string",
   "code": "ERROR_CODE",
   "retryable": true
-&#125;
+}
 ```
 **Timeout**: Xs
 

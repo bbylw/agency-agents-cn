@@ -73,9 +73,9 @@ npm install your-package
 ```
 
 ```javascript
-import &#123; doTheThing &#125; from 'your-package';
+import { doTheThing } from 'your-package';
 
-const result = await doTheThing(&#123; input: 'hello' &#125;);
+const result = await doTheThing({ input: 'hello' });
 console.log(result); // "hello world"
 ```
 
@@ -232,7 +232,7 @@ npm init -y
 
 You should see output like:
 ```
-Wrote to /path/to/my-project/package.json: &#123; ... &#125;
+Wrote to /path/to/my-project/package.json: { ... }
 ```
 
 > **Tip**: If you see `EACCES` errors, [fix npm permissions](https://link) or use `npx`.
